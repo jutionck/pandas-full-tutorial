@@ -65,4 +65,4 @@ Files you save during the exercises go to `output/`.
 
 ## Next steps
 
-After the final project you will have `output/customer_features.parquet`, a table ready for your first model. Suggested order: basic statistics → scikit-learn (train/test split, logistic regression, evaluation) → feature engineering.
+After the final project you will have `output/customer_features.parquet`, a table ready for your first model. Continue with [sql-with-python-tutorial](https://github.com/jutionck/sql-with-python-tutorial), which uses the same data. Suggested order after the learning path: basic statistics → scikit-learn (train/test split, logistic regression, evaluation) → feature engineering.
