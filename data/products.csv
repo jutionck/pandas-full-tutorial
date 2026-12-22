@@ -1,0 +1,101 @@
+product_id,product_name,category,price,cost
+P001,Earphone Basic,Electronics,709000,588400
+P002,Earphone Plus,Electronics,151000,126900
+P003,Earphone Premium,Electronics,1120000,928900
+P004,Earphone Mini,Electronics,820000,708000
+P005,Power Bank Basic,Electronics,1070000,844200
+P006,Power Bank Plus,Electronics,1445000,1226800
+P007,Power Bank Premium,Electronics,1484000,1314800
+P008,Power Bank Mini,Electronics,1391000,1190400
+P009,Keyboard Basic,Electronics,973000,753200
+P010,Keyboard Plus,Electronics,884000,757700
+P011,Keyboard Premium,Electronics,853000,743400
+P012,Keyboard Mini,Electronics,298000,239400
+P013,Speaker Basic,Electronics,833000,675200
+P014,Speaker Plus,Electronics,297000,229100
+P015,Speaker Premium,Electronics,1281000,1047600
+P016,Speaker Mini,Electronics,216000,162500
+P017,Smartwatch Basic,Electronics,789000,609900
+P018,Smartwatch Plus,Electronics,1102000,949200
+P019,Smartwatch Premium,Electronics,458000,381500
+P020,Smartwatch Mini,Electronics,359000,284500
+P021,Shirt Basic,Fashion,409000,227500
+P022,Shirt Plus,Fashion,408000,208700
+P023,Shirt Premium,Fashion,202000,110300
+P024,Shirt Mini,Fashion,258000,159900
+P025,Dress Basic,Fashion,122000,73100
+P026,Dress Plus,Fashion,400000,223000
+P027,Dress Premium,Fashion,207000,114400
+P028,Dress Mini,Fashion,188000,111300
+P029,Pants Basic,Fashion,264000,160900
+P030,Pants Plus,Fashion,310000,171100
+P031,Pants Premium,Fashion,343000,188800
+P032,Pants Mini,Fashion,415000,209900
+P033,Jacket Basic,Fashion,440000,261200
+P034,Jacket Plus,Fashion,398000,217900
+P035,Jacket Premium,Fashion,390000,203900
+P036,Jacket Mini,Fashion,362000,180900
+P037,Shoes Basic,Fashion,194000,105200
+P038,Shoes Plus,Fashion,199000,106300
+P039,Shoes Premium,Fashion,383000,197600
+P040,Shoes Mini,Fashion,356000,174600
+P041,Pan Basic,Home,471000,325400
+P042,Pan Plus,Home,271000,184600
+P043,Pan Premium,Home,553000,382700
+P044,Pan Mini,Home,265000,171700
+P045,Bed Sheet Basic,Home,479000,297400
+P046,Bed Sheet Plus,Home,492000,308000
+P047,Bed Sheet Premium,Home,493000,291900
+P048,Bed Sheet Mini,Home,74000,53300
+P049,Shelf Basic,Home,528000,371500
+P050,Shelf Plus,Home,573000,367500
+P051,Shelf Premium,Home,208000,124400
+P052,Shelf Mini,Home,326000,199100
+P053,Lamp Basic,Home,565000,328000
+P054,Lamp Plus,Home,129000,79300
+P055,Lamp Premium,Home,159000,97200
+P056,Lamp Mini,Home,411000,257200
+P057,Blender Basic,Home,388000,273400
+P058,Blender Plus,Home,381000,258000
+P059,Blender Premium,Home,251000,151200
+P060,Blender Mini,Home,226000,161600
+P061,Serum Basic,Beauty,167000,78300
+P062,Serum Plus,Beauty,129000,70600
+P063,Serum Premium,Beauty,177000,90000
+P064,Serum Mini,Beauty,225000,117900
+P065,Sunscreen Basic,Beauty,171000,78100
+P066,Sunscreen Plus,Beauty,53000,30000
+P067,Sunscreen Premium,Beauty,162000,79100
+P068,Sunscreen Mini,Beauty,160000,70200
+P069,Lipstick Basic,Beauty,211000,97100
+P070,Lipstick Plus,Beauty,207000,104500
+P071,Lipstick Premium,Beauty,91000,39500
+P072,Lipstick Mini,Beauty,209000,95000
+P073,Face Wash Basic,Beauty,41000,22000
+P074,Face Wash Plus,Beauty,107000,51800
+P075,Face Wash Premium,Beauty,84000,46200
+P076,Face Wash Mini,Beauty,95000,43600
+P077,Perfume Basic,Beauty,98000,44900
+P078,Perfume Plus,Beauty,100000,44200
+P079,Perfume Premium,Beauty,65000,31700
+P080,Perfume Mini,Beauty,223000,97700
+P081,Coffee Basic,Food,44000,33300
+P082,Coffee Plus,Food,135000,97900
+P083,Coffee Premium,Food,47000,32400
+P084,Coffee Mini,Food,44000,28500
+P085,Chips Basic,Food,66000,46900
+P086,Chips Plus,Food,64000,45800
+P087,Chips Premium,Food,55000,37300
+P088,Chips Mini,Food,122000,91900
+P089,Dates Basic,Food,58000,41200
+P090,Dates Plus,Food,53000,33800
+P091,Dates Premium,Food,115000,75200
+P092,Dates Mini,Food,72000,50300
+P093,Honey Basic,Food,40000,25700
+P094,Honey Plus,Food,62000,47300
+P095,Honey Premium,Food,98000,67000
+P096,Honey Mini,Food,20000,14300
+P097,Chili Sauce Basic,Food,27000,19100
+P098,Chili Sauce Plus,Food,117000,80600
+P099,Chili Sauce Premium,Food,55000,35000
+P100,Chili Sauce Mini,Food,18000,12400

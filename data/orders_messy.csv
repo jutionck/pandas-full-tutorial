@@ -1,0 +1,1241 @@
+Order ID,Order Date,Customer Name,City,Product,Price,Quantity,Payment Method
+T03412,2024-12-22,Indah Pratama, Bandung ,Shirt Plus,Rp 408.000,1.0,COD
+T02139,14/09/2024,Bayu Lubis,Bandung,Speaker Basic,Rp 833.000,2.0,
+T02754,06/11/2024,Yusuf Susanto,Bandung,Serum Mini,Rp 225.000,1.0,E-Wallet
+T05197,16/04/2025,Fitri Kurniawan, Surabaya ,Blender Basic,Rp 388.000,1.0,COD
+T00706,2024-04-08,Gita Hidayat,Jakarta,Coffee Plus,Rp 135.000,3.0,E-Wallet
+T03520,02/01/2025,Budi Hidayat,jakarta,Blender Premium,251000,1.0,Credit Card
+T04713,2025-03-19,Agus Nasution,Jakarta,Dress Basic,Rp 122.000,2.0,
+T01958,2024-08-27,Budi Permata, Makassar ,Lipstick Premium,91000,2.0,Bank Transfer
+T00533,2024-03-25,Fajar Saputra,denpasar,Dates Basic,Rp 58.000,2.0,E-Wallet
+T05131,2025-04-11,Yusuf Susanto, Surabaya ,Earphone Premium,Rp 1.120.000,1.0,Bank Transfer
+T08160,2025-10-08,Lestari Halim,DENPASAR,Chili Sauce Premium,55000,2.0,COD
+T03915,04/02/2025,Tono Firmansyah,Surabaya,Power Bank Plus,Rp 1.445.000,3.0,E-Wallet
+T00411,2024-03-15,Maya Anggraini,JAKARTA,Pants Mini,415000,3.0,E-Wallet
+T08138,2025-10-07,Fitri Firmansyah,Denpasar,Blender Premium,251000,1.0,COD
+T01021,2024-05-17,Gita Gunawan,Medan,Lamp Mini,411000,2.0,COD
+T04050,2025-02-13,Wulan Permata,Bandung,Shelf Premium,Rp 208.000,2.0,E-Wallet
+T02250,2024-09-23,Bayu Saputra,Bandung,Smartwatch Mini,359000,1.0,E-Wallet
+T06329,01/07/2025,Adi Permata,Semarang,Serum Mini,Rp 225.000,2.0,COD
+T00292,2024-02-28,Ayu Saputra,Bandung,Power Bank Basic,Rp 1.070.000,3.0,E-Wallet
+T05307,2025-04-25,Hadi Wijaya,Jakarta,Perfume Basic,Rp 98.000,1.0,Bank Transfer
+T04696,18/03/2025,Lestari Lubis,Yogyakarta,Perfume Basic,Rp 98.000,1.0,Credit Card
+T03101,2024-12-02,Rina Siregar,Medan,Speaker Mini,Rp 216.000,1.0,Bank Transfer
+T00587,2024-03-30,Gita Anggraini,MEDAN,Speaker Premium,Rp 1.281.000,2.0,COD
+T05704,2025-05-20,Dian Nasution,BANDUNG,Serum Mini,Rp 225.000,2.0,Bank Transfer
+T00800,2024-04-20,Kartika Setiawan,Surabaya,Shirt Basic,Rp 409.000,1.0,Bank Transfer
+T01600,2024-07-22,Nanda Nasution, Jakarta ,Speaker Premium,Rp 1.281.000,4.0,COD
+T04748,2025-03-21,Wulan Rahayu,Bandung,Bed Sheet Mini,Rp 74.000,4.0,Credit Card
+T07645,13/09/2025,Maya Firmansyah,BANDUNG,Earphone Premium,Rp 1.120.000,1.0,E-Wallet
+T06002,2025-06-09,Adi Wijaya,Jakarta,Bed Sheet Premium,Rp 493.000,1.0,Bank Transfer
+T04632,2025-03-16,Ayu Nasution,Bandung,Chili Sauce Premium,Rp 55.000,1.0,E-Wallet
+T09645,13/12/2025,Dewi Wibowo,,Shirt Plus,408000,3.0,E-Wallet
+T07465,06/09/2025,Citra Setiawan,,Pants Mini,415000,1.0,E-Wallet
+T02341,2024-09-30,Fajar Saputra,Jakarta,Blender Basic,388000,1.0,E-Wallet
+T01732,2024-08-04,Sari Nugroho,Bandung,Chips Plus,Rp 64.000,1.0,
+T08966,15/11/2025,Hadi Wijaya,makassar,Jacket Premium,Rp 390.000,,E-Wallet
+T06544,2025-07-14,Ayu Kurniawan,Bandung,Speaker Mini,216000,2.0,E-Wallet
+T04950,2025-03-30,Agus Kurniawan,Medan,Shirt Plus,408000,1.0,COD
+T01218,2024-06-12,Adi Permata,,Pants Mini,Rp 415.000,1.0,Credit Card
+T08521,2025-10-26,Gita Gunawan,BANDUNG,Honey Premium,98000,1.0,E-Wallet
+T07826,2025-09-22,Lestari Lubis,Jkt,Power Bank Mini,Rp 1.391.000,3.0,Bank Transfer
+T04303,2025-03-03,Lestari Lubis,Yogyakarta,Dress Basic,Rp 122.000,1.0,E-Wallet
+T04522,2025-03-11,Rina Lubis,bandung,Coffee Mini,Rp 44.000,3.0,COD
+T03123,2024-12-04,Gita Gunawan,Surabaya,Lamp Plus,129000,,E-Wallet
+T06562,2025-07-15,Budi Hidayat,MEDAN,Serum Mini,Rp 225.000,2.0,Bank Transfer
+T09446,2025-12-08,Kartika Wijaya, Bandung ,Pan Basic,471000,4.0,Bank Transfer
+T03687,16/01/2025,Nanda Hidayat,Makassar,Perfume Basic,98000,2.0,Bank Transfer
+T07415,2025-09-03,Eka Gunawan,Denpasar,Face Wash Plus,Rp 107.000,1.0,E-Wallet
+T06769,2025-07-27,Nanda Nugroho,Makassar,Shelf Mini,Rp 326.000,2.0,Bank Transfer
+T01570,2024-07-19,Joko Nasution,Denpasar,Lipstick Premium,91000,2.0,Bank Transfer
+T04769,2025-03-22,Adi Wijaya,Jakarta,Blender Basic,388000,3.0,E-Wallet
+T05091,2025-04-09,Kartika Wijaya,Bandung,Chili Sauce Premium,Rp 55.000,5.0,Bank Transfer
+T09784,20/12/2025,Gita Maharani,DENPASAR,Shelf Plus,Rp 573.000,2.0,E-Wallet
+T04871,2025-03-26,Hadi Halim,surabaya,Perfume Plus,Rp 100.000,,Bank Transfer
+T05941,2025-06-05,Bayu Pratama,Yogyakarta,Shirt Plus,408000,3.0,
+T00765,17/04/2024,Budi Saputra,Surabaya,Dates Mini,Rp 72.000,1.0,Bank Transfer
+T00317,04/03/2024,Maya Purnama,Jakarta,Serum Mini,225000,1.0,Bank Transfer
+T00961,09/05/2024,Budi Susanto,Denpasar,Chili Sauce Basic,27000,2.0,COD
+T08613,31/10/2025,Adi Permata,Semarang,Sunscreen Mini,Rp 160.000,999.0,E-Wallet
+T01982,2024-08-31,Budi Halim,YOGYAKARTA,Jacket Premium,Rp 390.000,,Credit Card
+T09966,2025-12-30,Gita Hidayat,BANDUNG,Dates Mini,Rp 72.000,2.0,E-Wallet
+T07822,2025-09-22,Agus Hidayat,Jakarta,Blender Basic,388000,1.0,COD
+T09150,24/11/2025,Kartika Lubis,MAKASSAR,Earphone Premium,Rp 1.120.000,3.0,COD
+T01373,2024-06-29,Yusuf Susanto,Surabaya,Shoes Basic,Rp 194.000,3.0,Credit Card
+T06502,12/07/2025,Hadi Halim,Jakarta,Sunscreen Basic,Rp 171.000,2.0,E-Wallet
+T05460,04/05/2025,Putri Siregar,,Shirt Premium,202000,3.0,E-Wallet
+T00293,28/02/2024,Kartika Halim,Yogyakarta,Chili Sauce Premium,Rp 55.000,1.0,Bank Transfer
+T00514,2024-03-24,Gita Hidayat,Jakarta,Shoes Premium,Rp 383.000,1.0,E-Wallet
+T08704,2025-11-05,Kartika Susanto,Jakarta,Serum Premium,177000,1.0,E-Wallet
+T05573,2025-05-11,Kartika Permata,,Shoes Premium,Rp 383.000,1.0,COD
+T02665,2024-10-28,Rizky Gunawan,Bandung,Dress Plus,Rp 400.000,1.0,E-Wallet
+T07745,2025-09-18,Fajar Pratama,Denpasar,Blender Basic,388000,3.0,E-Wallet
+T03252,2024-12-12,Rina Kurniawan, Jakarta ,Lipstick Basic,211000,1.0,Bank Transfer
+T09191,26/11/2025,Agus Kurniawan,Medan,Smartwatch Mini,Rp 359.000,1.0,Credit Card
+T05251,2025-04-20,Putri Pratama,Bandung,Speaker Plus,Rp 297.000,1.0,E-Wallet
+T05941,2025-06-05,Bayu Pratama,Yogyakarta,Shirt Plus,408000,3.0,
+T05911,2025-06-03,Hadi Halim,Jakarta,Chips Plus,64000,1.0,E-Wallet
+T08710,05/11/2025,Indah Pratama,Surabaya,Lamp Mini,Rp 411.000,1.0,COD
+T08482,2025-10-24,Dian Wibowo,Jakarta,Smartwatch Mini,Rp 359.000,2.0,COD
+T07621,2025-09-12,Sari Setiawan,Medan,Keyboard Basic,Rp 973.000,1.0,
+T02456,2024-10-09,Gita Nugroho,Bandung,Shirt Mini,Rp 258.000,1.0,Credit Card
+T02253,2024-09-23,Gita Siregar, Semarang ,Coffee Mini,44000,2.0,Bank Transfer
+T04517,2025-03-11,Indah Kurniawan,Medan,Shoes Premium,Rp 383.000,1.0,Bank Transfer
+T08094,2025-10-05,Hadi Wijaya,Jakarta,Serum Premium,177000,2.0,E-Wallet
+T05663,2025-05-18,Budi Pratama,Jkt,Earphone Mini,820000,3.0,E-Wallet
+T06135,2025-06-19,Maya Firmansyah,Bandung,Serum Premium,Rp 177.000,1.0,
+T07888,2025-09-26,Yusuf Anggraini, Surabaya ,Dress Basic,Rp 122.000,3.0,Credit Card
+T07334,30/08/2025,Dewi Wibowo, Jakarta ,Earphone Basic,709000,3.0,Credit Card
+T09746,19/12/2025,Indah Susanto, Bandung ,Coffee Mini,Rp 44.000,2.0,Bank Transfer
+T03777,2025-01-25,Hadi Rahayu,Jakarta,Speaker Basic,833000,,Bank Transfer
+T08070,2025-10-04,Agus Gunawan,Denpasar,Blender Premium,Rp 251.000,1.0,Bank Transfer
+T05654,2025-05-17,Hadi Nasution,jakarta,Jacket Basic,440000,4.0,Bank Transfer
+T06689,22/07/2025,Indah Kurniawan,Medan,Pants Mini,Rp 415.000,2.0,E-Wallet
+T04152,22/02/2025,Ayu Nasution,Bandung,Jacket Premium,Rp 390.000,2.0,Credit Card
+T07205,2025-08-22,Eka Kurniawan,Jakarta,Perfume Basic,Rp 98.000,1.0,E-Wallet
+T00462,2024-03-19,Ayu Susanto, Denpasar ,Dress Premium,Rp 207.000,1.0,Bank Transfer
+T02738,04/11/2024,Nanda Wijaya,Bandung,Earphone Basic,709000,3.0,E-Wallet
+T00104,2024-01-23,Tono Firmansyah,Surabaya,Chips Plus,Rp 64.000,4.0,E-Wallet
+T07145,19/08/2025,Dewi Permata,Medan,Lamp Premium,Rp 159.000,2.0,E-Wallet
+T02378,04/10/2024,Bayu Lubis,Bandung,Speaker Premium,1281000,2.0,Bank Transfer
+T00368,2024-03-11,Indah Maharani,Semarang,Chili Sauce Premium,Rp 55.000,1.0,Bank Transfer
+T09418,2025-12-07,Hadi Anggraini,Bandung,Blender Basic,Rp 388.000,4.0,Bank Transfer
+T08021,2025-10-01,Fajar Gunawan,Surabaya,Power Bank Basic,1070000,1.0,COD
+T04711,18/03/2025,Adi Kurniawan,Makassar,Smartwatch Basic,789000,3.0,Bank Transfer
+T05606,2025-05-14,Agus Hidayat,,Power Bank Mini,1391000,3.0,COD
+T05285,23/04/2025,Fajar Saputra,Denpasar,Bed Sheet Mini,Rp 74.000,2.0,COD
+T00568,2024-03-28,Joko Nasution,Medan,Blender Premium,Rp 251.000,1.0,Bank Transfer
+T03124,2024-12-04,Dewi Susanto,Jakarta,Chips Premium,55000,1.0,COD
+T08612,2025-10-31,Hadi Wijaya,Jakarta,Sunscreen Mini,160000,1.0,E-Wallet
+T07204,2025-08-22,Adi Wijaya,,Keyboard Plus,Rp 884.000,1.0,E-Wallet
+T02546,2024-10-16,Nanda Permata,Surabaya,Dates Mini,Rp 72.000,2.0,E-Wallet
+T01942,2024-08-25,Bayu Wibowo,Jakarta,Smartwatch Basic,Rp 789.000,1.0,Bank Transfer
+T06827,2025-07-31,Maya Rahayu,Semarang,Face Wash Plus,Rp 107.000,2.0,E-Wallet
+T07908,26/09/2025,Budi Wibowo,,Dates Basic,Rp 58.000,1.0,Bank Transfer
+T02185,2024-09-18,Adi Rahayu,SEMARANG,Blender Basic,Rp 388.000,1.0,E-Wallet
+T02770,07/11/2024,Fajar Maharani,medan,Dress Plus,Rp 400.000,1.0,E-Wallet
+T01409,2024-07-02,Gita Pratama,Jakarta,Dates Basic,Rp 58.000,,E-Wallet
+T05129,2025-04-11,Fajar Permata,Jakarta,Face Wash Basic,41000,,COD
+T06473,2025-07-10,Kartika Wijaya,bandung,Dress Basic,Rp 122.000,2.0,Credit Card
+T00322,2024-03-05,Rina Hidayat,surabaya,Chili Sauce Premium,Rp 55.000,3.0,COD
+T01361,2024-06-28,Gita Hidayat,Jakarta,Coffee Mini,44000,1.0,Bank Transfer
+T05590,2025-05-13,Nanda Wibowo, Semarang ,Speaker Premium,Rp 1.281.000,2.0,E-Wallet
+T07472,2025-09-06,Citra Saputra,yogyakarta,Dress Mini,Rp 188.000,1.0,E-Wallet
+T06071,2025-06-15,Eka Anggraini,Jakarta,Earphone Basic,Rp 709.000,1.0,E-Wallet
+T04099,2025-02-17,Dian Wibowo,Jakarta,Perfume Mini,Rp 223.000,3.0,Bank Transfer
+T00020,05/01/2024,Yusuf Lubis,Surabaya,Shirt Plus,408000,2.0,COD
+T05184,15/04/2025,Budi Hidayat, Medan ,Lipstick Plus,207000,3.0,COD
+T06941,2025-08-08,Dian Wibowo,Makassar,Chips Premium,Rp 55.000,1.0,Credit Card
+T08285,13/10/2025,Sari Setiawan,Bandung,Jacket Basic,Rp 440.000,1.0,E-Wallet
+T00336,2024-03-07,Kartika Anggraini, Makassar ,Shirt Mini,Rp 258.000,2.0,Bank Transfer
+T01898,20/08/2024,Ayu Kurniawan,Bandung,Shelf Mini,326000,1.0,COD
+T03949,06/02/2025,Joko Halim,MEDAN,Smartwatch Premium,Rp 458.000,3.0,E-Wallet
+T00350,2024-03-09,Rizky Gunawan,Bandung,Dates Mini,72000,2.0,Bank Transfer
+T00783,2024-04-19,Adi Wijaya,Jakarta,Power Bank Basic,1070000,1.0,E-Wallet
+T05628,2025-05-15,Wulan Firmansyah, Jakarta ,Power Bank Basic,Rp 1.070.000,3.0,E-Wallet
+T02751,05/11/2024,Bayu Hidayat,Jakarta,Shoes Premium,Rp 383.000,1.0,
+T09809,21/12/2025,Kartika Wijaya,bandung,Smartwatch Mini,359000,1.0,E-Wallet
+T02179,17/09/2024,Gita Lubis,Denpasar,Dates Premium,115000,1.0,Bank Transfer
+T03598,09/01/2025,Sari Susanto,Yogyakarta,Chips Plus,64000,2.0,E-Wallet
+T09097,2025-11-21,Eka Purnama,Surabaya,Pants Premium,343000,1.0,E-Wallet
+T08447,2025-10-22,Eka Susanto,Jakarta,Shelf Plus,Rp 573.000,1.0,COD
+T05490,2025-05-06,Rizky Wijaya,Jogja,Chips Plus,64000,1.0,E-Wallet
+T05027,2025-04-04,Dewi Saputra,Jakarta,Perfume Premium,Rp 65.000,2.0,E-Wallet
+T07206,2025-08-22,Hadi Wijaya,Jakarta,Power Bank Mini,Rp 1.391.000,3.0,COD
+T09407,2025-12-06,Sari Maharani,Jakarta,Chili Sauce Basic,27000,4.0,COD
+T07283,2025-08-27,Kartika Siregar, Denpasar ,Smartwatch Basic,Rp 789.000,1.0,Bank Transfer
+T08729,2025-11-06,Adi Wijaya,Jakarta,Blender Premium,251000,1.0,E-Wallet
+T07709,2025-09-16,Gita Gunawan,semarang,Speaker Mini,216000,3.0,
+T08820,10/11/2025,Hadi Wijaya,Jakarta,Keyboard Plus,Rp 884.000,2.0,
+T09401,2025-12-06,Dian Gunawan,jakarta,Shoes Premium,Rp 383.000,2.0,COD
+T05971,08/06/2025,Hadi Halim,Jkt,Shoes Mini,356000,1.0,COD
+T07151,19/08/2025,Wulan Wibowo,medan,Lamp Plus,129000,1.0,E-Wallet
+T07579,2025-09-10,Dian Gunawan,Jakarta,Blender Plus,381000,2.0,E-Wallet
+T05157,2025-04-13,Maya Lubis, Denpasar ,Earphone Basic,709000,1.0,E-Wallet
+T07696,2025-09-16,Wulan Wibowo,Semarang,Shelf Plus,Rp 573.000,1.0,Bank Transfer
+T05862,2025-05-31,Rizky Anggraini,Jakarta,Sunscreen Plus,53000,1.0,Bank Transfer
+T08001,01/10/2025,Kartika Susanto,Jakarta,Sunscreen Premium,Rp 162.000,1.0,E-Wallet
+T03474,2024-12-28,Putri Siregar,Semarang,Lipstick Premium,91000,1.0,E-Wallet
+T07933,2025-09-28,Joko Kurniawan,Medan,Chili Sauce Premium,55000,2.0,COD
+T01834,2024-08-13,Budi Setiawan,Semarang,Perfume Basic,98000,1.0,E-Wallet
+T02421,07/10/2024,Wulan Nugroho,surabaya,Chili Sauce Premium,Rp 55.000,2.0,E-Wallet
+T03465,2024-12-28,Adi Kurniawan,Semarang,Sunscreen Basic,Rp 171.000,1.0,
+T03486,2024-12-29,Citra Rahayu,Medan,Dates Basic,Rp 58.000,,Bank Transfer
+T03571,07/01/2025,Adi Kurniawan,Makassar,Lipstick Premium,Rp 91.000,,COD
+T01672,2024-07-28,Rina Lubis, Bandung ,Keyboard Plus,884000,4.0,E-Wallet
+T09477,2025-12-09,Nanda Pratama,denpasar,Pants Basic,Rp 264.000,2.0,Bank Transfer
+T09341,04/12/2025,Adi Rahayu, Semarang ,Speaker Premium,Rp 1.281.000,2.0,
+T01596,21/07/2024,Dewi Purnama,Semarang,Coffee Mini,Rp 44.000,1.0,E-Wallet
+T08317,2025-10-15,Bayu Wibowo,Bandung,Speaker Premium,Rp 1.281.000,3.0,
+T01733,04/08/2024,Joko Nasution,Medan,Face Wash Plus,Rp 107.000,1.0,Credit Card
+T00036,2024-01-08,Wulan Wibowo,Jakarta,Serum Mini,Rp 225.000,2.0,Bank Transfer
+T01157,06/06/2024,Wulan Anggraini,Yogyakarta,Face Wash Mini,95000,1.0,E-Wallet
+T02233,2024-09-22,Kartika Wijaya,bandung,Smartwatch Premium,Rp 458.000,2.0,Bank Transfer
+T08159,08/10/2025,Tono Firmansyah,Surabaya,Dress Mini,Rp 188.000,1.0,COD
+T08261,2025-10-11,Gita Nugroho,Denpasar,Jacket Mini,362000,1.0,Bank Transfer
+T04984,2025-03-31,Eka Susanto,yogyakarta,Lipstick Mini,209000,3.0,E-Wallet
+T06101,2025-06-17,Putri Pratama,bandung,Jacket Basic,Rp 440.000,1.0,E-Wallet
+T06040,2025-06-12,Kartika Nugroho,Jakarta,Honey Premium,Rp 98.000,2.0,
+T07087,2025-08-16,Hadi Halim,Jakarta,Bed Sheet Mini,Rp 74.000,1.0,Bank Transfer
+T02030,2024-09-03,Indah Kurniawan,MEDAN,Serum Mini,225000,3.0,E-Wallet
+T01661,2024-07-27,Dewi Siregar, Jakarta ,Dress Plus,400000,3.0,E-Wallet
+T05929,2025-06-04,Dian Nugroho,Medan,Shoes Mini,356000,1.0,Credit Card
+T02493,2024-10-11,Hadi Nasution,Jakarta,Blender Premium,251000,1.0,E-Wallet
+T04439,2025-03-08,Budi Wibowo,Makassar,Blender Premium,251000,1.0,E-Wallet
+T02944,2024-11-19,Putri Maharani,Yogyakarta,Speaker Basic,833000,1.0,COD
+T08240,2025-10-10,Ayu Purnama,Surabaya,Shoes Premium,Rp 383.000,2.0,E-Wallet
+T06851,2025-08-01,Citra Nasution,jakarta,Earphone Basic,709000,1.0,COD
+T03033,28/11/2024,Dian Nugroho,SURABAYA,Shoes Premium,Rp 383.000,1.0,E-Wallet
+T01085,26/05/2024,Gita Hidayat,Jakarta,Coffee Mini,Rp 44.000,2.0,E-Wallet
+T08671,03/11/2025,Tono Rahayu,Semarang,Face Wash Premium,Rp 84.000,1.0,E-Wallet
+T01727,2024-08-03,Putri Anggraini,JAKARTA,Sunscreen Plus,Rp 53.000,2.0,Bank Transfer
+T03818,2025-01-28,Fajar Saputra,Denpasar,Smartwatch Basic,Rp 789.000,1.0,Credit Card
+T04059,2025-02-14,Dewi Purnama,Semarang,Chips Premium,Rp 55.000,2.0,Credit Card
+T02923,18/11/2024,Sari Nugroho,Surabaya,Shoes Premium,383000,1.0,E-Wallet
+T08236,10/10/2025,Gita Wijaya,Yogyakarta,Perfume Basic,Rp 98.000,2.0,Bank Transfer
+T01254,16/06/2024,Hadi Wijaya,Jakarta,Jacket Premium,Rp 390.000,3.0,COD
+T01113,2024-06-01,Budi Kurniawan,Jakarta,Bed Sheet Plus,492000,4.0,E-Wallet
+T02465,2024-10-10,Dewi Purnama,Jakarta,Chili Sauce Premium,Rp 55.000,4.0,E-Wallet
+T08284,2025-10-13,Rina Susanto,MAKASSAR,Shirt Plus,408000,1.0,
+T01663,2024-07-28,Wulan Wijaya,Bandung,Dress Basic,Rp 122.000,2.0,Bank Transfer
+T05577,12/05/2025,Bayu Gunawan,jakarta,Lamp Basic,Rp 565.000,1.0,E-Wallet
+T08835,2025-11-11,Bayu Firmansyah, Jakarta ,Sunscreen Premium,Rp 162.000,1.0,Credit Card
+T08135,07/10/2025,Sari Nugroho,Bandung,Chili Sauce Basic,Rp 27.000,2.0,COD
+T04099,2025-02-17,Dian Wibowo,Jakarta,Perfume Mini,Rp 223.000,3.0,Bank Transfer
+T00440,2024-03-17,Fajar Saputra,Denpasar,Serum Mini,Rp 225.000,4.0,Bank Transfer
+T03018,2024-11-26,Agus Pratama, Semarang ,Serum Mini,225000,3.0,E-Wallet
+T06121,18/06/2025,Putri Maharani,Yogyakarta,Smartwatch Mini,359000,2.0,Bank Transfer
+T07408,2025-09-02,Agus Susanto,Jakarta,Face Wash Mini,Rp 95.000,3.0,COD
+T03913,2025-02-04,Adi Wijaya,Bandung,Lamp Basic,565000,6.0,E-Wallet
+T05610,2025-05-14,Gita Maharani,Denpasar,Lamp Plus,Rp 129.000,3.0,E-Wallet
+T09931,2025-12-28,Wulan Maharani, Semarang ,Smartwatch Mini,Rp 359.000,1.0,E-Wallet
+T01502,12/07/2024,Maya Nugroho,YOGYAKARTA,Earphone Basic,709000,3.0,E-Wallet
+T06077,2025-06-15,Putri Pratama,Bandung,Honey Plus,Rp 62.000,2.0,E-Wallet
+T04717,2025-03-19,Eka Purnama,SURABAYA,Blender Premium,251000,1.0,Bank Transfer
+T01319,2024-06-23,Maya Purnama,Jkt,Shoes Premium,Rp 383.000,3.0,
+T00170,07/02/2024,Joko Nasution,Medan,Sunscreen Basic,171000,1.0,E-Wallet
+T08263,11/10/2025,Gita Lubis,DENPASAR,Serum Mini,225000,2.0,E-Wallet
+T01225,14/06/2024,Yusuf Susanto, Bandung ,Earphone Premium,Rp 1.120.000,1.0,COD
+T06483,2025-07-11,Yusuf Maharani,Makassar,Honey Premium,98000,2.0,E-Wallet
+T03048,29/11/2024,Ayu Firmansyah,Bandung,Earphone Basic,709000,2.0,E-Wallet
+T04899,27/03/2025,Indah Rahayu,MAKASSAR,Smartwatch Basic,Rp 789.000,,E-Wallet
+T02076,2024-09-08,Sari Nugroho,BANDUNG,Pan Plus,271000,3.0,Bank Transfer
+T01607,2024-07-22,Budi Permata,makassar,Smartwatch Plus,Rp 1.102.000,1.0,Bank Transfer
+T03400,2024-12-21,Wulan Wijaya,Jogja,Chili Sauce Premium,Rp 55.000,1.0,Bank Transfer
+T08279,12/10/2025,Rina Anggraini,Semarang,Perfume Basic,98000,2.0,Bank Transfer
+T03870,2025-02-01,Nanda Permata,SURABAYA,Bed Sheet Premium,493000,1.0,Bank Transfer
+T02679,2024-10-29,Rizky Lubis,SURABAYA,Dress Basic,122000,2.0,Credit Card
+T06769,2025-07-27,Nanda Nugroho,Makassar,Shelf Mini,Rp 326.000,2.0,Bank Transfer
+T07489,2025-09-07,Agus Kurniawan,Medan,Speaker Plus,Rp 297.000,3.0,E-Wallet
+T04478,2025-03-10,Fitri Kurniawan,Surabaya,Smartwatch Basic,789000,2.0,E-Wallet
+T08297,2025-10-13,Kartika Lubis,Makassar,Smartwatch Basic,789000,1.0,
+T01796,2024-08-10,Adi Wijaya,Jakarta,Shirt Plus,Rp 408.000,1.0,Bank Transfer
+T06150,20/06/2025,Fajar Halim,MAKASSAR,Dress Basic,Rp 122.000,2.0,Bank Transfer
+T08139,2025-10-07,Lestari Wijaya,Makassar,Earphone Basic,Rp 709.000,2.0,E-Wallet
+T09893,2025-12-26,Eka Anggraini,Jakarta,Chips Premium,Rp 55.000,3.0,COD
+T02517,2024-10-13,Citra Maharani,Medan,Speaker Basic,833000,2.0,E-Wallet
+T03096,2024-12-01,Wulan Rahayu,Bandung,Coffee Mini,Rp 44.000,1.0,E-Wallet
+T03838,2025-01-29,Citra Firmansyah, Jakarta ,Chips Premium,Rp 55.000,2.0,Bank Transfer
+T09872,2025-12-25,Hadi Wibowo,Denpasar,Shirt Basic,409000,1.0,E-Wallet
+T02459,2024-10-10,Bayu Hidayat,JAKARTA,Power Bank Basic,1070000,1.0,E-Wallet
+T04958,2025-03-30,Kartika Rahayu,Surabaya,Lipstick Plus,Rp 207.000,1.0,Bank Transfer
+T04722,2025-03-19,Fajar Gunawan,Surabaya,Chili Sauce Premium,55000,2.0,Bank Transfer
+T04639,2025-03-16,Indah Maharani, Semarang ,Coffee Premium,Rp 47.000,1.0,Bank Transfer
+T00656,2024-04-04,Maya Nugroho,yogyakarta,Shoes Premium,Rp 383.000,2.0,E-Wallet
+T05441,2025-05-03,Eka Saputra,Bandung,Honey Plus,Rp 62.000,1.0,E-Wallet
+T08128,2025-10-07,Gita Lubis,Surabaya,Dress Basic,122000,3.0,E-Wallet
+T01471,09/07/2024,Yusuf Purnama,Semarang,Pants Basic,264000,1.0,E-Wallet
+T00170,07/02/2024,Joko Nasution,Medan,Sunscreen Basic,171000,1.0,E-Wallet
+T04415,08/03/2025,Hadi Wijaya,Jakarta,Earphone Basic,709000,2.0,E-Wallet
+T07685,15/09/2025,Putri Siregar,semarang,Lipstick Premium,Rp 91.000,1.0,Credit Card
+T05791,2025-05-27,Fitri Purnama,medan,Chili Sauce Basic,Rp 27.000,2.0,E-Wallet
+T04505,2025-03-10,Maya Permata,SURABAYA,Serum Mini,225000,1.0,E-Wallet
+T03394,2024-12-21,Gita Lubis,Surabaya,Pants Mini,Rp 415.000,3.0,COD
+T04520,11/03/2025,Ayu Wijaya,Semarang,Earphone Mini,820000,1.0,E-Wallet
+T08519,2025-10-26,Eka Kurniawan,Jakarta,Speaker Plus,Rp 297.000,2.0,COD
+T02875,13/11/2024,Agus Purnama,Bandung,Keyboard Plus,Rp 884.000,1.0,E-Wallet
+T06872,2025-08-03,Rizky Siregar,Denpasar,Chips Premium,55000,1.0,Bank Transfer
+T00593,2024-03-30,Putri Hidayat, Bandung ,Dress Mini,188000,1.0,
+T08896,11/11/2025,Adi Wijaya,JAKARTA,Jacket Premium,Rp 390.000,3.0,Bank Transfer
+T04191,2025-02-25,Indah Pratama,Bandung,Shoes Mini,356000,1.0,
+T03205,2024-12-11,Ayu Siregar,Makassar,Lipstick Premium,91000,1.0,Bank Transfer
+T04964,2025-03-30,Kartika Pratama,Medan,Face Wash Plus,107000,2.0,COD
+T07493,2025-09-07,Dewi Halim,Semarang,Lipstick Plus,Rp 207.000,1.0,
+T06548,14/07/2025,Ayu Setiawan,Jakarta,Perfume Basic,Rp 98.000,2.0,E-Wallet
+T05399,2025-05-01,Lestari Halim,Jkt,Keyboard Basic,Rp 973.000,1.0,E-Wallet
+T00377,12/03/2024,Dian Wibowo,Jkt,Smartwatch Mini,359000,2.0,E-Wallet
+T02413,06/10/2024,Tono Firmansyah,SURABAYA,Perfume Basic,Rp 98.000,1.0,Bank Transfer
+T06203,2025-06-22,Budi Wibowo,BANDUNG,Blender Basic,Rp 388.000,3.0,E-Wallet
+T07889,26/09/2025,Gita Hidayat,,Chili Sauce Premium,Rp 55.000,1.0,Bank Transfer
+T07773,2025-09-20,Putri Susanto,Surabaya,Pants Mini,415000,2.0,E-Wallet
+T02885,15/11/2024,Dewi Purnama,Semarang,Chili Sauce Basic,Rp 27.000,3.0,Credit Card
+T07641,2025-09-13,Indah Kurniawan, Medan ,Lipstick Premium,Rp 91.000,4.0,E-Wallet
+T06686,2025-07-22,Wulan Firmansyah, Jakarta ,Face Wash Premium,Rp 84.000,1.0,E-Wallet
+T02523,2024-10-14,Eka Setiawan, Medan ,Face Wash Premium,Rp 84.000,3.0,E-Wallet
+T02361,2024-10-03,Ayu Permata,SURABAYA,Speaker Mini,216000,1.0,E-Wallet
+T05854,31/05/2025,Joko Lubis, Jakarta ,Pants Premium,Rp 343.000,1.0,COD
+T03024,2024-11-26,Bayu Wibowo,Jakarta,Coffee Mini,Rp 44.000,3.0,E-Wallet
+T05455,2025-05-04,Dewi Halim,surabaya,Lipstick Premium,91000,1.0,E-Wallet
+T00577,2024-03-29,Gita Anggraini,Medan,Coffee Mini,Rp 44.000,2.0,E-Wallet
+T01027,2024-05-17,Yusuf Hidayat,yogyakarta,Earphone Premium,1120000,3.0,E-Wallet
+T05528,09/05/2025,Budi Halim,,Jacket Premium,390000,2.0,Bank Transfer
+T02996,2024-11-24,Sari Rahayu,Jakarta,Shelf Plus,Rp 573.000,1.0,E-Wallet
+T08016,2025-10-01,Lestari Susanto,Medan,Shirt Premium,Rp 202.000,,E-Wallet
+T01361,2024-06-28,Gita Hidayat,Jakarta,Coffee Mini,44000,1.0,Bank Transfer
+T02146,2024-09-15,Bayu Hidayat,Jakarta,Shirt Plus,Rp 408.000,1.0,E-Wallet
+T04802,2025-03-23,Lestari Nugroho,jakarta,Chili Sauce Premium,55000,1.0,Credit Card
+T09064,20/11/2025,Fajar Wijaya,JAKARTA,Perfume Basic,98000,1.0,E-Wallet
+T07851,2025-09-24,Rina Saputra,JAKARTA,Speaker Premium,1281000,2.0,Bank Transfer
+T04930,2025-03-29,Maya Hidayat,,Power Bank Premium,Rp 1.484.000,1.0,E-Wallet
+T01108,2024-05-31,Dian Susanto,Jkt,Smartwatch Plus,Rp 1.102.000,1.0,Credit Card
+T08192,2025-10-10,Hadi Rahayu,Semarang,Lamp Basic,Rp 565.000,2.0,Bank Transfer
+T01122,2024-06-02,Adi Rahayu,Semarang,Keyboard Premium,853000,,Credit Card
+T04880,26/03/2025,Wulan Wijaya,YOGYAKARTA,Lamp Mini,Rp 411.000,1.0,E-Wallet
+T03542,2025-01-03,Dewi Permata,Medan,Chips Premium,Rp 55.000,5.0,E-Wallet
+T06604,18/07/2025,Eka Kurniawan,,Keyboard Plus,884000,1.0,Bank Transfer
+T01112,2024-05-31,Kartika Setiawan,Surabaya,Chips Basic,66000,2.0,COD
+T09162,2025-11-25,Joko Nasution,Medan,Face Wash Premium,84000,2.0,E-Wallet
+T07517,2025-09-08,Budi Setiawan,semarang,Chips Premium,55000,1.0,
+T01761,2024-08-07,Budi Firmansyah,Makassar,Chips Premium,Rp 55.000,2.0,Credit Card
+T07170,2025-08-21,Adi Wijaya,Jakarta,Honey Premium,Rp 98.000,1.0,Bank Transfer
+T02246,2024-09-23,Adi Wijaya,jakarta,Serum Premium,Rp 177.000,2.0,COD
+T02524,2024-10-14,Fajar Wijaya,Jakarta,Sunscreen Plus,Rp 53.000,3.0,E-Wallet
+T03530,2025-01-03,Lestari Saputra,Jakarta,Bed Sheet Plus,Rp 492.000,1.0,Bank Transfer
+T03008,25/11/2024,Budi Halim,Surabaya,Serum Premium,177000,1.0,E-Wallet
+T05095,2025-04-09,Bayu Saputra,YOGYAKARTA,Pants Premium,343000,1.0,COD
+T03356,2024-12-19,Sari Gunawan,Bandung,Smartwatch Basic,Rp 789.000,2.0,Credit Card
+T09000,16/11/2025,Rina Nugroho,Semarang,Keyboard Plus,884000,1.0,E-Wallet
+T07156,2025-08-20,Maya Hidayat,Semarang,Sunscreen Plus,53000,2.0,E-Wallet
+T05904,02/06/2025,Putri Siregar,Semarang,Lipstick Basic,211000,1.0,
+T06744,27/07/2025,Budi Wibowo,YOGYAKARTA,Chili Sauce Premium,Rp 55.000,1.0,E-Wallet
+T05939,2025-06-05,Gita Rahayu,Jakarta,Power Bank Plus,1445000,4.0,Credit Card
+T05124,2025-04-11,Yusuf Nugroho,jakarta,Smartwatch Plus,1102000,2.0,COD
+T02708,01/11/2024,Joko Saputra,Makassar,Shoes Premium,Rp 383.000,2.0,E-Wallet
+T04382,2025-03-06,Gita Lubis, Surabaya ,Chili Sauce Premium,Rp 55.000,3.0,E-Wallet
+T05222,18/04/2025,Nanda Permata, Surabaya ,Speaker Plus,Rp 297.000,2.0,COD
+T09050,2025-11-19,Budi Setiawan,Semarang,Shoes Premium,Rp 383.000,1.0,E-Wallet
+T05649,2025-05-17,Rina Halim,Jakarta,Perfume Plus,Rp 100.000,3.0,E-Wallet
+T07530,2025-09-09,Maya Pratama,Jkt,Earphone Mini,Rp 820.000,2.0,COD
+T06085,2025-06-16,Kartika Hidayat,Yogyakarta,Honey Basic,Rp 40.000,1.0,Bank Transfer
+T00268,2024-02-24,Fajar Saputra,Denpasar,Honey Premium,98000,2.0,
+T00145,01/02/2024,Hadi Wijaya,Jakarta,Earphone Basic,709000,1.0,Bank Transfer
+T01924,2024-08-24,Dewi Siregar,jakarta,Smartwatch Basic,Rp 789.000,1.0,COD
+T04124,20/02/2025,Hadi Nasution,Jakarta,Smartwatch Basic,Rp 789.000,2.0,E-Wallet
+T01088,26/05/2024,Joko Nasution,Medan,Jacket Basic,Rp 440.000,1.0,COD
+T02535,2024-10-15,Rina Kurniawan,Jakarta,Dates Mini,Rp 72.000,1.0,COD
+T08518,26/10/2025,Eka Purnama,surabaya,Chili Sauce Premium,55000,2.0,Bank Transfer
+T08244,2025-10-11,Kartika Saputra,Bandung,Pants Mini,415000,1.0,COD
+T08971,15/11/2025,Fajar Gunawan, Surabaya ,Smartwatch Premium,Rp 458.000,1.0,Bank Transfer
+T00011,2024-01-03,Rizky Kurniawan,Surabaya,Serum Mini,225000,1.0,Bank Transfer
+T00795,2024-04-20,Putri Maharani,YOGYAKARTA,Earphone Basic,Rp 709.000,1.0,COD
+T07018,2025-08-12,Yusuf Nugroho,Jakarta,Honey Basic,Rp 40.000,2.0,E-Wallet
+T08774,2025-11-08,Wulan Firmansyah, Surabaya ,Jacket Premium,Rp 390.000,999.0,Bank Transfer
+T03685,16/01/2025,Bayu Lubis, Bandung ,Speaker Basic,Rp 833.000,3.0,E-Wallet
+T08383,2025-10-18,Bayu Setiawan,Jakarta,Face Wash Basic,Rp 41.000,2.0,E-Wallet
+T07812,2025-09-22,Joko Purnama,SURABAYA,Perfume Basic,Rp 98.000,4.0,E-Wallet
+T08583,2025-10-29,Rizky Hidayat, Bandung ,Chili Sauce Premium,Rp 55.000,1.0,E-Wallet
+T02593,2024-10-21,Putri Permata, Medan ,Keyboard Plus,Rp 884.000,,
+T09910,2025-12-27,Lestari Halim,denpasar,Speaker Premium,1281000,2.0,COD
+T02621,23/10/2024,Hadi Wibowo, Denpasar ,Coffee Premium,Rp 47.000,1.0,Bank Transfer
+T09460,2025-12-09,Nanda Permata,Surabaya,Honey Premium,98000,,Credit Card
+T03310,2024-12-16,Agus Purnama,Bandung,Keyboard Plus,884000,2.0,Bank Transfer
+T00020,05/01/2024,Yusuf Lubis,Surabaya,Shirt Plus,408000,2.0,COD
+T00701,2024-04-08,Joko Lubis,Jakarta,Shirt Plus,Rp 408.000,2.0,E-Wallet
+T05666,18/05/2025,Hadi Saputra,Surabaya,Honey Plus,Rp 62.000,1.0,E-Wallet
+T04631,2025-03-16,Dewi Permata,SURABAYA,Pan Basic,471000,2.0,E-Wallet
+T09548,2025-12-12,Yusuf Nugroho, Jakarta ,Sunscreen Mini,Rp 160.000,1.0,E-Wallet
+T07324,30/08/2025,Eka Kurniawan,BANDUNG,Power Bank Basic,Rp 1.070.000,3.0,E-Wallet
+T08934,2025-11-13,Fitri Kurniawan,Surabaya,Shirt Basic,Rp 409.000,1.0,Bank Transfer
+T03483,2024-12-29,Rizky Wijaya,YOGYAKARTA,Lamp Premium,Rp 159.000,1.0,COD
+T02911,2024-11-17,Lestari Nugroho,Bandung,Perfume Premium,65000,2.0,Bank Transfer
+T01776,2024-08-08,Fajar Saputra,DENPASAR,Blender Basic,Rp 388.000,3.0,COD
+T06364,2025-07-03,Kartika Lubis,Makassar,Earphone Premium,1120000,1.0,COD
+T06919,2025-08-06,Rina Permata,Bandung,Dress Basic,Rp 122.000,2.0,E-Wallet
+T08343,16/10/2025,Bayu Wijaya,Medan,Blender Premium,Rp 251.000,1.0,E-Wallet
+T03527,2025-01-03,Dewi Kurniawan,,Lamp Plus,Rp 129.000,1.0,
+T00441,17/03/2024,Ayu Setiawan,,Dress Basic,122000,1.0,Bank Transfer
+T00448,2024-03-17,Putri Permata,medan,Face Wash Mini,Rp 95.000,3.0,E-Wallet
+T05203,17/04/2025,Nanda Wibowo,Semarang,Power Bank Mini,Rp 1.391.000,3.0,COD
+T01673,28/07/2024,Ayu Permata,Surabaya,Speaker Premium,Rp 1.281.000,1.0,Bank Transfer
+T00040,08/01/2024,Wulan Wibowo,Jakarta,Keyboard Plus,Rp 884.000,1.0,Bank Transfer
+T09116,22/11/2025,Fitri Halim,Jakarta,Chili Sauce Premium,Rp 55.000,2.0,COD
+T06022,2025-06-11,Agus Hidayat,Jkt,Pants Premium,Rp 343.000,2.0,E-Wallet
+T02466,2024-10-10,Citra Firmansyah,surabaya,Jacket Mini,362000,1.0,E-Wallet
+T04920,2025-03-28,Bayu Setiawan,Jakarta,Speaker Premium,Rp 1.281.000,2.0,Bank Transfer
+T06790,29/07/2025,Bayu Susanto,Jakarta,Speaker Plus,Rp 297.000,-1.0,
+T09135,23/11/2025,Lestari Lubis,Medan,Perfume Basic,Rp 98.000,1.0,E-Wallet
+T04068,2025-02-15,Lestari Saputra,Jakarta,Chili Sauce Premium,Rp 55.000,1.0,Bank Transfer
+T09031,2025-11-18,Fitri Permata,bandung,Lipstick Premium,Rp 91.000,1.0,COD
+T09792,20/12/2025,Fitri Firmansyah,Denpasar,Power Bank Basic,Rp 1.070.000,1.0,Bank Transfer
+T08280,2025-10-12,Indah Anggraini, Jakarta ,Power Bank Premium,1484000,5.0,E-Wallet
+T08179,2025-10-10,Wulan Lubis,Surabaya,Blender Premium,Rp 251.000,3.0,
+T04705,2025-03-18,Rina Permata,Jkt,Blender Basic,388000,1.0,Credit Card
+T09588,2025-12-12,Sari Nugroho,Jakarta,Speaker Premium,1281000,2.0,
+T03131,2024-12-05,Bayu Gunawan,Semarang,Pants Mini,Rp 415.000,1.0,E-Wallet
+T06164,2025-06-20,Yusuf Lubis,Jakarta,Face Wash Basic,41000,2.0,E-Wallet
+T05145,2025-04-12,Wulan Permata,makassar,Shoes Premium,Rp 383.000,1.0,E-Wallet
+T02240,2024-09-23,Yusuf Lubis,Surabaya,Chili Sauce Premium,Rp 55.000,2.0,Bank Transfer
+T03405,2024-12-22,Gita Lubis,Surabaya,Shoes Premium,Rp 383.000,3.0,Credit Card
+T03016,26/11/2024,Bayu Lubis,Makassar,Dress Basic,122000,2.0,COD
+T01865,2024-08-17,Ayu Wijaya,Jakarta,Sunscreen Premium,Rp 162.000,1.0,E-Wallet
+T03934,2025-02-05,Lestari Purnama,,Perfume Basic,98000,2.0,E-Wallet
+T00009,2024-01-02,Maya Siregar,Surabaya,Jacket Mini,362000,1.0,E-Wallet
+T00024,2024-01-06,Dewi Pratama, Jakarta ,Jacket Premium,Rp 390.000,1.0,COD
+T03935,2025-02-05,Yusuf Susanto,Surabaya,Shoes Mini,Rp 356.000,1.0,E-Wallet
+T02543,2024-10-15,Dewi Kurniawan,medan,Earphone Basic,709000,1.0,COD
+T09609,2025-12-12,Nanda Hidayat,BANDUNG,Earphone Basic,Rp 709.000,1.0,E-Wallet
+T06553,2025-07-14,Rina Saputra,Jakarta,Shelf Mini,Rp 326.000,1.0,COD
+T04503,2025-03-10,Rina Gunawan,Jakarta,Shelf Plus,Rp 573.000,3.0,COD
+T08973,15/11/2025,Dian Wijaya,Yogyakarta,Sunscreen Premium,162000,3.0,E-Wallet
+T07700,2025-09-16,Adi Wijaya, Jakarta ,Bed Sheet Premium,Rp 493.000,2.0,COD
+T01693,2024-07-30,Gita Lubis,Denpasar,Shirt Mini,Rp 258.000,3.0,E-Wallet
+T03482,29/12/2024,Lestari Nugroho,Jakarta,Chili Sauce Premium,55000,1.0,E-Wallet
+T00120,27/01/2024,Maya Pratama, Jakarta ,Serum Mini,Rp 225.000,,E-Wallet
+T09973,30/12/2025,Gita Lubis,Surabaya,Shirt Mini,Rp 258.000,2.0,Credit Card
+T07754,2025-09-19,Budi Permata, Makassar ,Shelf Plus,Rp 573.000,1.0,E-Wallet
+T08847,2025-11-11,Fajar Firmansyah,Semarang,Lamp Basic,565000,1.0,COD
+T07048,2025-08-14,Fajar Pratama,jakarta,Shoes Premium,383000,2.0,Credit Card
+T08709,2025-11-05,Nanda Permata,Yogyakarta,Lipstick Plus,Rp 207.000,1.0,
+T07654,2025-09-14,Lestari Halim,Denpasar,Perfume Basic,98000,1.0,E-Wallet
+T06596,17/07/2025,Hadi Wijaya,Jakarta,Chips Plus,64000,4.0,COD
+T04820,2025-03-24,Sari Setiawan,Bandung,Pants Plus,310000,2.0,Credit Card
+T02928,18/11/2024,Hadi Gunawan,Makassar,Power Bank Premium,1484000,1.0,E-Wallet
+T00249,2024-02-21,Joko Rahayu,Bandung,Coffee Mini,Rp 44.000,1.0,COD
+T06086,16/06/2025,Fitri Nasution, Bandung ,Shoes Premium,383000,1.0,E-Wallet
+T02108,2024-09-10,Fajar Saputra,,Face Wash Mini,95000,3.0,Bank Transfer
+T02393,2024-10-05,Ayu Permata, Surabaya ,Dress Plus,400000,1.0,E-Wallet
+T00108,2024-01-23,Lestari Anggraini,Jakarta,Keyboard Mini,Rp 298.000,2.0,E-Wallet
+T02819,2024-11-11,Lestari Lubis,YOGYAKARTA,Pants Plus,Rp 310.000,1.0,E-Wallet
+T03707,18/01/2025,Budi Wibowo,BANDUNG,Lipstick Premium,91000,1.0,COD
+T00312,2024-03-03,Bayu Permata, Denpasar ,Jacket Mini,Rp 362.000,4.0,Credit Card
+T02616,2024-10-23,Dewi Wibowo,Jakarta,Shelf Plus,573000,5.0,E-Wallet
+T00762,2024-04-16,Eka Nasution,Jakarta,Coffee Mini,Rp 44.000,2.0,E-Wallet
+T07235,2025-08-24,Yusuf Lubis,Jkt,Chips Plus,Rp 64.000,4.0,E-Wallet
+T00347,2024-03-09,Indah Permata,Surabaya,Smartwatch Premium,458000,1.0,Bank Transfer
+T04828,2025-03-24,Bayu Setiawan, Denpasar ,Shoes Premium,383000,1.0,Bank Transfer
+T01685,29/07/2024,Lestari Nugroho,Jakarta,Speaker Premium,1281000,2.0,Credit Card
+T00933,2024-05-06,Budi Hidayat, Jakarta ,Chips Plus,Rp 64.000,1.0,E-Wallet
+T07229,2025-08-24,Hadi Nasution,Jakarta,Blender Premium,Rp 251.000,3.0,E-Wallet
+T08732,06/11/2025,Lestari Anggraini,Semarang,Speaker Mini,Rp 216.000,2.0,E-Wallet
+T07607,2025-09-11,Fitri Rahayu,surabaya,Perfume Mini,Rp 223.000,3.0,Credit Card
+T00484,2024-03-20,Rizky Pratama,Yogyakarta,Perfume Mini,223000,2.0,E-Wallet
+T03397,21/12/2024,Nanda Permata,SURABAYA,Perfume Basic,Rp 98.000,1.0,E-Wallet
+T09240,29/11/2025,Joko Lubis,Denpasar,Dates Basic,58000,3.0,E-Wallet
+T06689,22/07/2025,Indah Kurniawan,Medan,Pants Mini,Rp 415.000,2.0,E-Wallet
+T04576,13/03/2025,Gita Lubis,Denpasar,Chili Sauce Premium,Rp 55.000,4.0,Credit Card
+T04650,2025-03-16,Budi Wibowo,Bandung,Keyboard Plus,884000,1.0,
+T01684,29/07/2024,Dian Nasution,bandung,Pan Premium,553000,3.0,E-Wallet
+T00001,2024-01-01,Dewi Wibowo,jakarta,Shirt Plus,408000,2.0,E-Wallet
+T04909,2025-03-28,Wulan Firmansyah,Jakarta,Smartwatch Basic,789000,4.0,E-Wallet
+T04994,2025-04-01,Gita Pratama,Jakarta,Lamp Premium,159000,2.0,E-Wallet
+T04103,2025-02-18,Ayu Setiawan,Jakarta,Smartwatch Basic,Rp 789.000,,E-Wallet
+T04541,12/03/2025,Budi Pratama,Jakarta,Pants Premium,Rp 343.000,1.0,E-Wallet
+T02689,2024-10-30,Joko Nasution, Denpasar ,Lamp Plus,129000,2.0,Bank Transfer
+T06005,2025-06-10,Agus Hidayat, Jakarta ,Face Wash Premium,84000,2.0,Bank Transfer
+T08215,2025-10-10,Rizky Hidayat,Bandung,Earphone Mini,820000,1.0,
+T02610,22/10/2024,Bayu Gunawan,Denpasar,Chili Sauce Premium,Rp 55.000,1.0,Bank Transfer
+T08730,2025-11-06,Hadi Nugroho,,Lamp Plus,129000,1.0,
+T07478,2025-09-06,Dian Gunawan,Jakarta,Shoes Premium,383000,1.0,E-Wallet
+T05796,2025-05-27,Rina Hidayat,Semarang,Lipstick Premium,91000,1.0,Credit Card
+T08850,2025-11-11,Wulan Kurniawan,semarang,Speaker Premium,1281000,4.0,E-Wallet
+T09103,2025-11-21,Kartika Rahayu,Surabaya,Serum Mini,225000,1.0,Bank Transfer
+T09394,2025-12-06,Kartika Maharani,Semarang,Honey Premium,Rp 98.000,1.0,E-Wallet
+T04892,2025-03-27,Putri Nasution,Bandung,Speaker Basic,Rp 833.000,1.0,Bank Transfer
+T00382,12/03/2024,Lestari Anggraini,Jogja,Perfume Basic,98000,1.0,COD
+T03575,2025-01-07,Rizky Hidayat,BANDUNG,Serum Mini,225000,1.0,COD
+T05939,2025-06-05,Gita Rahayu,Jakarta,Power Bank Plus,1445000,4.0,Credit Card
+T00624,2024-04-01,Fajar Purnama,semarang,Shoes Premium,Rp 383.000,1.0,E-Wallet
+T07714,2025-09-17,Wulan Wijaya,Bandung,Power Bank Mini,Rp 1.391.000,1.0,Credit Card
+T08675,2025-11-03,Adi Halim,Surabaya,Face Wash Plus,Rp 107.000,2.0,E-Wallet
+T02914,2024-11-17,Rizky Halim,Jakarta,Chili Sauce Premium,Rp 55.000,3.0,
+T08277,2025-10-12,Wulan Wijaya, Bandung ,Coffee Mini,Rp 44.000,2.0,Bank Transfer
+T02274,25/09/2024,Adi Permata,SEMARANG,Lamp Plus,Rp 129.000,1.0,E-Wallet
+T04082,2025-02-16,Dewi Purnama, Semarang ,Lipstick Premium,91000,3.0,Bank Transfer
+T07439,2025-09-04,Ayu Nasution,Bandung,Shelf Plus,Rp 573.000,2.0,Bank Transfer
+T03001,2024-11-25,Indah Halim,Denpasar,Perfume Basic,98000,1.0,COD
+T09138,23/11/2025,Gita Gunawan,Bandung,Power Bank Basic,1070000,1.0,COD
+T04897,27/03/2025,Wulan Lubis, Denpasar ,Dress Plus,Rp 400.000,6.0,COD
+T07494,07/09/2025,Budi Hidayat,Jkt,Smartwatch Premium,Rp 458.000,1.0,E-Wallet
+T04772,2025-03-22,Hadi Wijaya,Jakarta,Perfume Mini,223000,2.0,E-Wallet
+T07377,2025-09-01,Ayu Setiawan, Jakarta ,Smartwatch Basic,Rp 789.000,1.0,Bank Transfer
+T04512,11/03/2025,Putri Hidayat,JAKARTA,Keyboard Plus,884000,1.0,Bank Transfer
+T07236,24/08/2025,Budi Halim,Surabaya,Chili Sauce Plus,117000,2.0,COD
+T01497,11/07/2024,Bayu Wibowo,Surabaya,Serum Mini,Rp 225.000,1.0,Credit Card
+T07523,2025-09-09,Sari Anggraini,Jakarta,Perfume Basic,Rp 98.000,2.0,COD
+T06455,2025-07-09,Lestari Anggraini,Yogyakarta,Shoes Plus,Rp 199.000,1.0,E-Wallet
+T00790,2024-04-19,Sari Nugroho, Surabaya ,Coffee Basic,44000,2.0,E-Wallet
+T03046,29/11/2024,Joko Firmansyah,Jakarta,Dress Premium,207000,2.0,E-Wallet
+T03873,2025-02-01,Dian Saputra, Bandung ,Serum Premium,177000,3.0,Bank Transfer
+T01892,20/08/2024,Maya Purnama,Jakarta,Power Bank Basic,1070000,2.0,E-Wallet
+T06290,2025-06-28,Hadi Nasution,Jakarta,Chili Sauce Premium,55000,3.0,Bank Transfer
+T05607,2025-05-14,Hadi Saputra, Surabaya ,Dates Premium,Rp 115.000,2.0,
+T05267,2025-04-22,Rina Susanto,JAKARTA,Keyboard Plus,884000,2.0,E-Wallet
+T01632,24/07/2024,Dian Susanto,Yogyakarta,Earphone Mini,820000,1.0,COD
+T04803,2025-03-23,Yusuf Susanto,Surabaya,Lipstick Premium,91000,2.0,COD
+T07316,2025-08-29,Wulan Wijaya,bandung,Jacket Premium,390000,3.0,E-Wallet
+T02148,2024-09-15,Bayu Rahayu,DENPASAR,Perfume Basic,Rp 98.000,2.0,
+T07143,2025-08-19,Joko Purnama,Surabaya,Smartwatch Basic,789000,1.0,E-Wallet
+T07397,02/09/2025,Sari Nugroho,JAKARTA,Sunscreen Plus,53000,2.0,E-Wallet
+T04141,22/02/2025,Indah Nugroho,SURABAYA,Face Wash Mini,Rp 95.000,2.0,
+T02847,11/11/2024,Gita Nugroho,Bandung,Power Bank Basic,Rp 1.070.000,1.0,COD
+T05909,03/06/2025,Indah Pratama,Bandung,Earphone Premium,1120000,1.0,E-Wallet
+T04904,2025-03-28,Gita Lubis,Denpasar,Sunscreen Basic,Rp 171.000,3.0,E-Wallet
+T05999,2025-06-09,Kartika Rahayu,Surabaya,Pants Plus,Rp 310.000,2.0,Credit Card
+T01499,12/07/2024,Joko Nasution, Medan ,Chili Sauce Mini,Rp 18.000,,
+T01091,2024-05-27,Maya Setiawan,makassar,Dress Plus,Rp 400.000,,COD
+T09990,2025-12-31,Dewi Wibowo,Jakarta,Blender Plus,Rp 381.000,2.0,
+T06262,26/06/2025,Hadi Halim, Jakarta ,Smartwatch Basic,Rp 789.000,2.0,E-Wallet
+T06409,06/07/2025,Citra Lubis,Bandung,Speaker Mini,Rp 216.000,3.0,COD
+T00564,2024-03-27,Maya Lubis,Denpasar,Shoes Mini,356000,2.0,
+T04540,12/03/2025,Rina Gunawan,Jakarta,Earphone Basic,Rp 709.000,2.0,COD
+T07202,22/08/2025,Rina Saputra,Jkt,Blender Premium,251000,2.0,COD
+T06809,30/07/2025,Maya Firmansyah,Bandung,Keyboard Plus,Rp 884.000,2.0,E-Wallet
+T00136,2024-01-30,Citra Rahayu,Medan,Blender Basic,Rp 388.000,3.0,COD
+T09829,23/12/2025,Citra Saputra,Semarang,Jacket Mini,362000,1.0,
+T04000,2025-02-10,Rina Gunawan, Jakarta ,Chili Sauce Premium,55000,3.0,Credit Card
+T08110,2025-10-06,Sari Maharani,JAKARTA,Smartwatch Plus,Rp 1.102.000,2.0,COD
+T01340,2024-06-25,Joko Pratama,Medan,Chips Plus,Rp 64.000,1.0,Credit Card
+T02019,02/09/2024,Gita Hidayat,Jakarta,Blender Premium,Rp 251.000,2.0,Bank Transfer
+T02518,2024-10-13,Eka Purnama,Surabaya,Shelf Plus,573000,3.0,E-Wallet
+T04081,2025-02-16,Hadi Nasution,Jakarta,Chips Plus,Rp 64.000,2.0,E-Wallet
+T06835,31/07/2025,Rina Rahayu,Jogja,Chips Plus,Rp 64.000,2.0,Bank Transfer
+T04373,06/03/2025,Dian Gunawan,Jakarta,Chili Sauce Premium,Rp 55.000,1.0,E-Wallet
+T02887,2024-11-15,Joko Nasution,MEDAN,Speaker Mini,216000,2.0,E-Wallet
+T02772,2024-11-07,Joko Pratama,Medan,Face Wash Plus,Rp 107.000,1.0,Credit Card
+T02317,29/09/2024,Maya Lubis,Denpasar,Smartwatch Premium,Rp 458.000,2.0,Bank Transfer
+T09863,2025-12-25,Rina Siregar,,Dates Basic,Rp 58.000,2.0,Bank Transfer
+T00669,2024-04-05,Eka Saputra, Bandung ,Power Bank Basic,Rp 1.070.000,2.0,E-Wallet
+T04443,2025-03-08,Putri Siregar,Semarang,Speaker Premium,Rp 1.281.000,1000.0,Credit Card
+T08800,2025-11-09,Wulan Maharani,Semarang,Keyboard Basic,973000,1.0,COD
+T08772,2025-11-08,Wulan Wibowo,semarang,Dates Mini,Rp 72.000,3.0,E-Wallet
+T08265,12/10/2025,Citra Setiawan,Yogyakarta,Speaker Basic,Rp 833.000,3.0,COD
+T09309,2025-12-02,Bayu Nasution,BANDUNG,Pants Premium,Rp 343.000,2.0,Bank Transfer
+T05538,09/05/2025,Wulan Firmansyah,SURABAYA,Pants Mini,415000,1.0,COD
+T09278,2025-12-01,Putri Anggraini,Medan,Power Bank Mini,Rp 1.391.000,1.0,E-Wallet
+T06791,29/07/2025,Wulan Firmansyah,JAKARTA,Pants Premium,Rp 343.000,,E-Wallet
+T07808,2025-09-21,Joko Gunawan,BANDUNG,Dress Basic,122000,1.0,Bank Transfer
+T05051,06/04/2025,Rizky Kurniawan,Denpasar,Blender Premium,251000,4.0,Bank Transfer
+T09188,26/11/2025,Dewi Siregar,JAKARTA,Blender Plus,381000,1.0,Bank Transfer
+T02485,2024-10-10,Agus Kurniawan,medan,Jacket Mini,362000,1.0,E-Wallet
+T08268,12/10/2025,Bayu Setiawan, Denpasar ,Dress Mini,Rp 188.000,1.0,Bank Transfer
+T03188,09/12/2024,Fitri Maharani,BANDUNG,Shoes Plus,199000,,E-Wallet
+T01852,2024-08-15,Budi Saputra,,Bed Sheet Plus,Rp 492.000,2.0,
+T07377,2025-09-01,Ayu Setiawan, Jakarta ,Smartwatch Basic,Rp 789.000,1.0,Bank Transfer
+T06310,30/06/2025,Bayu Firmansyah,Jakarta,Serum Mini,225000,2.0,COD
+T02516,2024-10-13,Budi Permata,Makassar,Perfume Mini,Rp 223.000,1.0,
+T07536,2025-09-09,Eka Anggraini, Jakarta ,Shoes Premium,383000,,COD
+T08178,2025-10-10,Eka Nasution,Bandung,Bed Sheet Premium,493000,2.0,E-Wallet
+T02021,2024-09-03,Putri Maharani,Yogyakarta,Pants Mini,Rp 415.000,2.0,E-Wallet
+T06801,2025-07-30,Rizky Gunawan,BANDUNG,Perfume Basic,Rp 98.000,1.0,E-Wallet
+T00475,20/03/2024,Hadi Wijaya,Makassar,Honey Premium,Rp 98.000,2.0,COD
+T00638,03/04/2024,Lestari Firmansyah,Surabaya,Earphone Basic,709000,,Bank Transfer
+T04891,27/03/2025,Adi Gunawan,jakarta,Sunscreen Basic,171000,2.0,E-Wallet
+T00249,2024-02-21,Joko Rahayu,Bandung,Coffee Mini,Rp 44.000,1.0,COD
+T08362,2025-10-18,Adi Siregar,Denpasar,Dates Premium,Rp 115.000,1.0,Credit Card
+T03781,2025-01-25,Dewi Purnama,Jkt,Shelf Basic,528000,2.0,COD
+T03768,2025-01-23,Maya Setiawan,,Speaker Mini,216000,1.0,E-Wallet
+T08792,09/11/2025,Indah Saputra, Medan ,Pants Premium,Rp 343.000,,E-Wallet
+T08630,01/11/2025,Nanda Purnama,Surabaya,Perfume Plus,Rp 100.000,2.0,E-Wallet
+T06201,2025-06-22,Eka Kurniawan, Bandung ,Honey Plus,62000,1.0,E-Wallet
+T00519,2024-03-24,Putri Susanto,Medan,Chips Mini,122000,2.0,Bank Transfer
+T00578,30/03/2024,Rina Siregar,Medan,Serum Mini,Rp 225.000,1.0,COD
+T04852,2025-03-25,Adi Gunawan,Jakarta,Perfume Basic,98000,2.0,Credit Card
+T00569,2024-03-28,Putri Permata,Medan,Dress Plus,400000,2.0,Bank Transfer
+T03870,2025-02-01,Nanda Permata,SURABAYA,Bed Sheet Premium,493000,1.0,Bank Transfer
+T06624,2025-07-19,Wulan Maharani,Semarang,Speaker Premium,1281000,1.0,E-Wallet
+T03647,2025-01-13,Rina Gunawan,Jakarta,Speaker Premium,Rp 1.281.000,2.0,Bank Transfer
+T05207,2025-04-17,Bayu Anggraini,Makassar,Bed Sheet Basic,Rp 479.000,2.0,COD
+T01079,25/05/2024,Wulan Anggraini, Denpasar ,Face Wash Mini,95000,2.0,E-Wallet
+T03351,2024-12-19,Budi Pratama,Jakarta,Lipstick Premium,91000,4.0,E-Wallet
+T08869,11/11/2025,Lestari Lubis,Yogyakarta,Chips Plus,Rp 64.000,2.0,E-Wallet
+T09055,19/11/2025,Joko Nasution,Jakarta,Honey Premium,98000,1.0,Bank Transfer
+T06341,2025-07-02,Adi Halim,Surabaya,Blender Premium,251000,2.0,Bank Transfer
+T00736,2024-04-13,Rizky Siregar,Denpasar,Jacket Mini,362000,5.0,COD
+T04831,2025-03-24,Nanda Nasution,Jakarta,Honey Premium,98000,3.0,Bank Transfer
+T05382,2025-04-29,Lestari Wibowo,Bandung,Pants Plus,Rp 310.000,1.0,E-Wallet
+T00394,2024-03-14,Gita Rahayu, Jakarta ,Dates Basic,Rp 58.000,1.0,Bank Transfer
+T02287,2024-09-27,Fitri Nasution,SURABAYA,Shirt Mini,Rp 258.000,2.0,Credit Card
+T05834,30/05/2025,Nanda Permata,SURABAYA,Honey Premium,98000,1.0,E-Wallet
+T01878,2024-08-18,Fitri Kurniawan,,Chips Plus,64000,,Bank Transfer
+T01759,07/08/2024,Rizky Siregar,Denpasar,Chips Plus,64000,,E-Wallet
+T01150,2024-06-05,Bayu Rahayu,Denpasar,Shoes Premium,383000,1.0,Bank Transfer
+T09575,2025-12-12,Fajar Gunawan,Surabaya,Speaker Premium,Rp 1.281.000,2.0,
+T03071,30/11/2024,Joko Lubis,Yogyakarta,Smartwatch Mini,359000,1.0,Bank Transfer
+T00909,2024-05-04,Lestari Siregar,Jakarta,Serum Mini,225000,4.0,COD
+T07282,2025-08-27,Yusuf Anggraini,Surabaya,Speaker Premium,Rp 1.281.000,2.0,COD
+T02026,2024-09-03,Ayu Susanto,Denpasar,Earphone Basic,709000,1.0,COD
+T09967,2025-12-30,Adi Kurniawan,MAKASSAR,Speaker Premium,Rp 1.281.000,1.0,Bank Transfer
+T00034,08/01/2024,Adi Maharani,surabaya,Blender Premium,Rp 251.000,1.0,Bank Transfer
+T03788,2025-01-25,Rina Gunawan,Jakarta,Lipstick Plus,Rp 207.000,2.0,E-Wallet
+T07842,2025-09-23,Nanda Nugroho,Makassar,Pants Premium,343000,1.0,COD
+T03195,2024-12-10,Kartika Wijaya,bandung,Keyboard Plus,884000,,Bank Transfer
+T05560,11/05/2025,Wulan Rahayu, Jakarta ,Sunscreen Premium,162000,2.0,E-Wallet
+T08077,04/10/2025,Eka Susanto,Yogyakarta,Smartwatch Plus,Rp 1.102.000,2.0,E-Wallet
+T04743,2025-03-20,Gita Lubis,DENPASAR,Honey Premium,98000,2.0,E-Wallet
+T03899,2025-02-03,Lestari Nugroho,Jkt,Coffee Basic,Rp 44.000,1.0,Bank Transfer
+T09411,2025-12-07,Fajar Saputra,Denpasar,Earphone Basic,Rp 709.000,3.0,E-Wallet
+T01148,2024-06-04,Rizky Lubis,SURABAYA,Chili Sauce Premium,Rp 55.000,5.0,Credit Card
+T04217,28/02/2025,Adi Firmansyah,Bandung,Lamp Mini,Rp 411.000,1.0,
+T09415,2025-12-07,Sari Rahayu,Jakarta,Lipstick Basic,Rp 211.000,3.0,E-Wallet
+T04614,15/03/2025,Nanda Nasution,Jakarta,Shirt Plus,408000,2.0,
+T01454,2024-07-07,Maya Setiawan, Makassar ,Chili Sauce Premium,55000,2.0,COD
+T09975,30/12/2025,Wulan Wibowo, Semarang ,Coffee Mini,Rp 44.000,1.0,Bank Transfer
+T08243,2025-10-11,Budi Nasution,denpasar,Keyboard Plus,884000,3.0,E-Wallet
+T05194,2025-04-16,Rizky Lubis,Semarang,Serum Mini,Rp 225.000,1.0,COD
+T07406,02/09/2025,Rizky Halim, Jakarta ,Serum Mini,Rp 225.000,3.0,E-Wallet
+T00030,2024-01-07,Agus Susanto,Jogja,Perfume Basic,98000,1.0,E-Wallet
+T04948,2025-03-30,Dian Pratama,Makassar,Lamp Premium,Rp 159.000,1.0,Bank Transfer
+T07602,11/09/2025,Hadi Nugroho,Jakarta,Sunscreen Basic,Rp 171.000,2.0,E-Wallet
+T02974,22/11/2024,Fajar Saputra,Jakarta,Shirt Mini,Rp 258.000,1.0,E-Wallet
+T02743,2024-11-05,Bayu Wibowo,Jakarta,Shelf Mini,Rp 326.000,1.0,Bank Transfer
+T08765,2025-11-08,Sari Nugroho,Surabaya,Dress Basic,Rp 122.000,1.0,COD
+T09920,2025-12-27,Joko Nasution, Jakarta ,Face Wash Basic,41000,2.0,E-Wallet
+T02125,2024-09-12,Ayu Wibowo,Jakarta,Serum Premium,177000,1.0,Credit Card
+T07802,2025-09-21,Dewi Saputra,Jakarta,Pants Premium,343000,3.0,Bank Transfer
+T07963,2025-09-29,Dewi Rahayu, Bandung ,Power Bank Basic,Rp 1.070.000,3.0,Bank Transfer
+T07059,2025-08-15,Maya Setiawan,Bandung,Jacket Basic,Rp 440.000,3.0,E-Wallet
+T07728,2025-09-17,Fitri Kurniawan,Bandung,Shirt Basic,Rp 409.000,2.0,COD
+T07486,07/09/2025,Ayu Setiawan,Jakarta,Smartwatch Mini,Rp 359.000,1.0,E-Wallet
+T04476,2025-03-10,Wulan Wibowo,Semarang,Smartwatch Mini,Rp 359.000,3.0,E-Wallet
+T07400,2025-09-02,Joko Gunawan,Bandung,Speaker Mini,Rp 216.000,1.0,COD
+T05821,2025-05-29,Adi Wijaya,Jakarta,Speaker Premium,1281000,750.0,Bank Transfer
+T06747,2025-07-27,Adi Wijaya,jakarta,Blender Basic,Rp 388.000,2.0,Bank Transfer
+T09829,23/12/2025,Citra Saputra,Semarang,Jacket Mini,362000,1.0,
+T03704,2025-01-18,Gita Gunawan,bandung,Dress Premium,Rp 207.000,3.0,E-Wallet
+T04515,2025-03-11,Hadi Wijaya,Jakarta,Serum Mini,Rp 225.000,1.0,E-Wallet
+T01769,08/08/2024,Indah Pratama,Bandung,Jacket Premium,Rp 390.000,2.0,E-Wallet
+T01786,09/08/2024,Dewi Setiawan,Makassar,Serum Mini,Rp 225.000,2.0,E-Wallet
+T08865,2025-11-11,Hadi Wijaya,Jakarta,Power Bank Basic,1070000,1.0,Bank Transfer
+T01684,29/07/2024,Dian Nasution,bandung,Pan Premium,553000,3.0,E-Wallet
+T00544,2024-03-26,Rizky Gunawan,Yogyakarta,Pan Plus,Rp 271.000,1.0,E-Wallet
+T01176,2024-06-08,Yusuf Lubis,Surabaya,Keyboard Basic,Rp 973.000,,E-Wallet
+T05235,2025-04-19,Hadi Anggraini,Bandung,Pants Mini,415000,1.0,COD
+T06267,2025-06-27,Yusuf Anggraini,surabaya,Dates Basic,Rp 58.000,1.0,Credit Card
+T08501,2025-10-25,Dian Nasution,Bandung,Power Bank Mini,1391000,1.0,Credit Card
+T01077,2024-05-25,Rina Hidayat,Bandung,Face Wash Premium,84000,1.0,Bank Transfer
+T06626,2025-07-19,Wulan Anggraini,,Blender Basic,388000,1.0,Bank Transfer
+T03388,21/12/2024,Ayu Nasution,BANDUNG,Pants Plus,Rp 310.000,1.0,Bank Transfer
+T05969,07/06/2025,Sari Nugroho,,Speaker Plus,Rp 297.000,6.0,COD
+T04314,2025-03-03,Dewi Permata,Medan,Chips Plus,Rp 64.000,3.0,E-Wallet
+T07887,2025-09-26,Ayu Setiawan,JAKARTA,Smartwatch Plus,Rp 1.102.000,2.0,E-Wallet
+T04270,02/03/2025,Budi Setiawan,,Lamp Plus,Rp 129.000,1.0,Bank Transfer
+T05980,08/06/2025,Maya Kurniawan,Makassar,Speaker Mini,Rp 216.000,2.0,Bank Transfer
+T02895,2024-11-16,Wulan Wibowo,Semarang,Jacket Premium,Rp 390.000,2.0,E-Wallet
+T03155,07/12/2024,Bayu Gunawan,Jakarta,Dress Mini,Rp 188.000,1.0,E-Wallet
+T00001,2024-01-01,Dewi Wibowo,jakarta,Shirt Plus,408000,2.0,E-Wallet
+T03007,2024-11-25,Tono Nasution,Jakarta,Power Bank Plus,Rp 1.445.000,2.0,
+T09766,2025-12-19,Sari Nugroho,Bandung,Chili Sauce Premium,55000,1.0,E-Wallet
+T04048,2025-02-13,Joko Gunawan,Bandung,Bed Sheet Premium,493000,2.0,Credit Card
+T00291,2024-02-28,Kartika Halim,YOGYAKARTA,Power Bank Plus,Rp 1.445.000,2.0,Bank Transfer
+T05607,2025-05-14,Hadi Saputra, Surabaya ,Dates Premium,Rp 115.000,2.0,
+T01384,30/06/2024,Eka Saputra, Jakarta ,Chili Sauce Premium,55000,3.0,Credit Card
+T03791,2025-01-25,Rina Gunawan,jakarta,Blender Premium,Rp 251.000,2.0,Credit Card
+T00971,2024-05-10,Dian Wijaya,Yogyakarta,Chili Sauce Premium,Rp 55.000,1.0,E-Wallet
+T07771,20/09/2025,Joko Nasution,Denpasar,Pan Basic,Rp 471.000,1.0,E-Wallet
+T04514,2025-03-11,Adi Wijaya,Jakarta,Pants Plus,Rp 310.000,3.0,E-Wallet
+T00604,2024-03-31,Ayu Siregar,Makassar,Smartwatch Mini,359000,4.0,COD
+T09994,31/12/2025,Agus Susanto,Jkt,Shirt Plus,408000,2.0,Bank Transfer
+T01495,2024-07-11,Lestari Anggraini,Jakarta,Chips Premium,55000,3.0,Bank Transfer
+T05823,2025-05-29,Fitri Maharani,BANDUNG,Blender Premium,Rp 251.000,,Bank Transfer
+T03411,22/12/2024,Hadi Nasution,Medan,Speaker Mini,Rp 216.000,1.0,COD
+T02030,2024-09-03,Indah Kurniawan,MEDAN,Serum Mini,225000,3.0,E-Wallet
+T00458,2024-03-18,Budi Halim,Surabaya,Earphone Mini,Rp 820.000,3.0,Bank Transfer
+T01069,24/05/2024,Budi Firmansyah,,Shirt Mini,Rp 258.000,1.0,COD
+T02474,2024-10-10,Budi Purnama,BANDUNG,Dates Basic,58000,2.0,Credit Card
+T05911,2025-06-03,Hadi Halim,Jakarta,Chips Plus,64000,1.0,E-Wallet
+T02699,31/10/2024,Hadi Setiawan, Bandung ,Pan Basic,Rp 471.000,1.0,
+T01898,20/08/2024,Ayu Kurniawan,Bandung,Shelf Mini,326000,1.0,COD
+T04203,2025-02-26,Adi Wijaya,Jakarta,Serum Mini,Rp 225.000,3.0,E-Wallet
+T05873,2025-06-01,Eka Wijaya,Makassar,Chili Sauce Premium,Rp 55.000,1.0,Bank Transfer
+T08182,2025-10-10,Eka Susanto,Jogja,Jacket Basic,Rp 440.000,2.0,COD
+T04171,2025-02-24,Adi Rahayu,Semarang,Keyboard Plus,884000,2.0,Bank Transfer
+T09496,2025-12-10,Dewi Setiawan,Jakarta,Earphone Mini,Rp 820.000,,Bank Transfer
+T02824,2024-11-11,Gita Rahayu,Jkt,Coffee Mini,Rp 44.000,2.0,E-Wallet
+T03466,2024-12-28,Indah Rahayu,Makassar,Blender Basic,Rp 388.000,2.0,
+T01331,24/06/2024,Rina Lubis,Makassar,Speaker Basic,833000,3.0,
+T00132,2024-01-30,Joko Halim,medan,Lamp Plus,Rp 129.000,3.0,Bank Transfer
+T04396,2025-03-07,Tono Purnama, Surabaya ,Coffee Plus,135000,,COD
+T01576,2024-07-20,Ayu Purnama,surabaya,Chili Sauce Basic,Rp 27.000,1.0,Bank Transfer
+T06063,2025-06-14,Citra Lubis,MAKASSAR,Chips Premium,Rp 55.000,1.0,E-Wallet
+T07466,06/09/2025,Dian Hidayat,Surabaya,Chili Sauce Premium,Rp 55.000,3.0,E-Wallet
+T01370,2024-06-28,Dewi Setiawan,Makassar,Chips Premium,55000,2.0,Bank Transfer
+T06293,2025-06-28,Citra Lubis,Bandung,Lamp Basic,565000,1.0,E-Wallet
+T05468,04/05/2025,Joko Saputra,Makassar,Smartwatch Mini,Rp 359.000,1.0,E-Wallet
+T01394,2024-07-01,Adi Wijaya,Jakarta,Chips Basic,66000,3.0,E-Wallet
+T04399,07/03/2025,Bayu Saputra,Yogyakarta,Shoes Premium,Rp 383.000,1.0,
+T08188,2025-10-10,Budi Wibowo,BANDUNG,Smartwatch Premium,Rp 458.000,,E-Wallet
+T09124,22/11/2025,Indah Kurniawan,Yogyakarta,Chips Plus,64000,1.0,Credit Card
+T04131,2025-02-20,Gita Firmansyah, Jakarta ,Blender Premium,251000,2.0,Bank Transfer
+T00488,2024-03-21,Wulan Rahayu, Medan ,Shirt Plus,408000,1.0,COD
+T08538,2025-10-26,Tono Rahayu,,Bed Sheet Premium,Rp 493.000,,
+T04901,2025-03-27,Maya Lubis,makassar,Coffee Basic,Rp 44.000,2.0,E-Wallet
+T05506,2025-05-07,Lestari Kurniawan,Semarang,Shelf Plus,Rp 573.000,1.0,Bank Transfer
+T01836,14/08/2024,Indah Gunawan,Jakarta,Shoes Premium,Rp 383.000,4.0,COD
+T01692,2024-07-30,Fitri Nasution,Surabaya,Blender Basic,388000,2.0,E-Wallet
+T08361,2025-10-17,Joko Lubis,yogyakarta,Shirt Premium,Rp 202.000,2.0,COD
+T01072,24/05/2024,Maya Lubis,Denpasar,Speaker Premium,Rp 1.281.000,2.0,Credit Card
+T07147,2025-08-19,Sari Hidayat,jakarta,Speaker Basic,Rp 833.000,,E-Wallet
+T07378,2025-09-01,Hadi Lubis, Semarang ,Honey Premium,98000,3.0,E-Wallet
+T08314,2025-10-15,Dian Pratama,Makassar,Honey Premium,Rp 98.000,1.0,Bank Transfer
+T01510,13/07/2024,Dian Kurniawan,medan,Power Bank Basic,Rp 1.070.000,2.0,COD
+T00287,2024-02-28,Fajar Saputra,Denpasar,Earphone Premium,Rp 1.120.000,-1.0,E-Wallet
+T00766,2024-04-17,Gita Lubis, Bandung ,Shoes Premium,Rp 383.000,2.0,E-Wallet
+T08404,2025-10-19,Bayu Lubis,Bandung,Blender Premium,Rp 251.000,,E-Wallet
+T04813,2025-03-24,Nanda Siregar,Semarang,Keyboard Mini,Rp 298.000,2.0,
+T05787,2025-05-26,Dewi Nugroho,BANDUNG,Chili Sauce Basic,27000,1.0,COD
+T08673,2025-11-03,Indah Kurniawan,MEDAN,Chili Sauce Premium,55000,1.0,E-Wallet
+T09965,2025-12-30,Hadi Siregar,Jakarta,Earphone Premium,Rp 1.120.000,1.0,Credit Card
+T04085,2025-02-16,Fitri Firmansyah,denpasar,Bed Sheet Basic,479000,1.0,E-Wallet
+T03950,2025-02-06,Joko Siregar,Bandung,Pants Premium,Rp 343.000,2.0,Credit Card
+T00107,23/01/2024,Citra Rahayu,Medan,Chili Sauce Premium,55000,1.0,E-Wallet
+T09834,23/12/2025,Sari Rahayu,Bandung,Keyboard Mini,Rp 298.000,2.0,COD
+T06006,10/06/2025,Ayu Setiawan,Jakarta,Lamp Mini,Rp 411.000,1.0,
+T09336,04/12/2025,Bayu Hidayat,Jakarta,Sunscreen Basic,Rp 171.000,2.0,E-Wallet
+T08664,2025-11-03,Ayu Purnama,Yogyakarta,Keyboard Plus,Rp 884.000,1.0,E-Wallet
+T03026,2024-11-27,Rina Hidayat,Bandung,Dates Basic,Rp 58.000,1.0,Credit Card
+T07549,2025-09-09,Gita Pratama,Jakarta,Earphone Premium,Rp 1.120.000,3.0,E-Wallet
+T08945,13/11/2025,Joko Nugroho,Jakarta,Serum Mini,225000,3.0,E-Wallet
+T03146,2024-12-06,Citra Firmansyah,Surabaya,Earphone Premium,Rp 1.120.000,2.0,E-Wallet
+T03843,2025-01-30,Bayu Lubis,Bandung,Lipstick Premium,91000,3.0,COD
+T02169,16/09/2024,Maya Anggraini,Bandung,Earphone Basic,709000,1.0,E-Wallet
+T06803,30/07/2025,Kartika Permata,yogyakarta,Pants Mini,Rp 415.000,2.0,Credit Card
+T01804,2024-08-10,Wulan Kurniawan,Jkt,Lipstick Basic,Rp 211.000,3.0,E-Wallet
+T03724,2025-01-20,Putri Siregar,SEMARANG,Coffee Mini,44000,1.0,E-Wallet
+T03258,12/12/2024,Ayu Purnama,yogyakarta,Lipstick Premium,Rp 91.000,1.0,E-Wallet
+T06647,2025-07-20,Gita Pratama,Jakarta,Shoes Premium,383000,1.0,E-Wallet
+T01419,2024-07-04,Adi Gunawan,surabaya,Honey Premium,Rp 98.000,3.0,Bank Transfer
+T00093,2024-01-21,Dian Nasution,Bandung,Coffee Basic,Rp 44.000,3.0,E-Wallet
+T08931,12/11/2025,Nanda Nasution,Yogyakarta,Shirt Plus,408000,1.0,E-Wallet
+T06256,2025-06-26,Rizky Rahayu,Semarang,Perfume Mini,223000,1.0,Bank Transfer
+T07406,02/09/2025,Rizky Halim, Jakarta ,Serum Mini,Rp 225.000,3.0,E-Wallet
+T04956,30/03/2025,Putri Siregar,semarang,Perfume Mini,223000,2.0,E-Wallet
+T00389,2024-03-13,Adi Maharani, Surabaya ,Dress Plus,400000,1.0,E-Wallet
+T02237,22/09/2024,Putri Permata,Medan,Dress Basic,122000,1.0,E-Wallet
+T09697,2025-12-16,Indah Susanto,Bandung,Pants Premium,343000,2.0,Credit Card
+T02255,23/09/2024,Bayu Nugroho,,Chips Plus,Rp 64.000,1.0,E-Wallet
+T07591,11/09/2025,Maya Maharani,Bandung,Earphone Plus,Rp 151.000,2.0,
+T05795,2025-05-27,Bayu Wibowo,BANDUNG,Face Wash Premium,84000,3.0,Bank Transfer
+T03034,2024-11-28,Agus Purnama,Bandung,Perfume Mini,Rp 223.000,1.0,COD
+T07935,28/09/2025,Ayu Pratama,MAKASSAR,Serum Mini,225000,1.0,COD
+T07421,2025-09-03,Adi Permata,Semarang,Sunscreen Mini,Rp 160.000,2.0,E-Wallet
+T07729,2025-09-17,Maya Firmansyah,Bandung,Speaker Basic,833000,2.0,E-Wallet
+T06411,2025-07-06,Dewi Purnama,SEMARANG,Honey Premium,Rp 98.000,1.0,Bank Transfer
+T06952,2025-08-09,Budi Saputra,Surabaya,Speaker Basic,833000,2.0,E-Wallet
+T04685,2025-03-17,Fitri Rahayu,surabaya,Chips Plus,Rp 64.000,2.0,E-Wallet
+T07895,2025-09-26,Bayu Halim,bandung,Power Bank Premium,1484000,2.0,COD
+T05759,2025-05-24,Ayu Saputra,Bandung,Dates Basic,58000,1.0,COD
+T08075,04/10/2025,Wulan Wijaya,YOGYAKARTA,Shirt Premium,202000,,Bank Transfer
+T03860,2025-01-31,Adi Wijaya,jakarta,Coffee Plus,Rp 135.000,5.0,Credit Card
+T03239,12/12/2024,Agus Anggraini,Yogyakarta,Coffee Mini,Rp 44.000,2.0,E-Wallet
+T05640,2025-05-16,Dian Wibowo,Jkt,Chili Sauce Premium,55000,1.0,E-Wallet
+T08143,2025-10-08,Citra Pratama,Denpasar,Sunscreen Mini,Rp 160.000,1.0,E-Wallet
+T06046,2025-06-13,Citra Rahayu,Medan,Chili Sauce Premium,Rp 55.000,2.0,E-Wallet
+T03459,2024-12-27,Rizky Siregar,Denpasar,Power Bank Basic,1070000,,Bank Transfer
+T03080,2024-12-01,Adi Wijaya,Jakarta,Shirt Basic,409000,2.0,Bank Transfer
+T03401,2024-12-21,Sari Rahayu, Jakarta ,Chips Basic,66000,3.0,Bank Transfer
+T00501,22/03/2024,Hadi Hidayat,Jakarta,Shoes Premium,Rp 383.000,4.0,COD
+T09616,2025-12-12,Bayu Wibowo,Denpasar,Jacket Basic,Rp 440.000,1.0,Bank Transfer
+T07873,25/09/2025,Rina Nugroho,Bandung,Power Bank Mini,1391000,1.0,COD
+T04211,27/02/2025,Citra Halim,Yogyakarta,Earphone Premium,Rp 1.120.000,1.0,E-Wallet
+T07262,2025-08-26,Nanda Nasution,yogyakarta,Lipstick Plus,Rp 207.000,1.0,Bank Transfer
+T05141,2025-04-12,Wulan Wibowo,Semarang,Serum Mini,Rp 225.000,1.0,E-Wallet
+T00810,2024-04-21,Indah Permata,Surabaya,Blender Premium,Rp 251.000,1.0,E-Wallet
+T03435,2024-12-25,Agus Kurniawan,Medan,Shirt Premium,Rp 202.000,1.0,Bank Transfer
+T05020,04/04/2025,Kartika Gunawan,Semarang,Jacket Basic,440000,2.0,Bank Transfer
+T05050,2025-04-06,Joko Siregar,bandung,Perfume Mini,Rp 223.000,2.0,E-Wallet
+T00595,2024-03-30,Ayu Susanto,Denpasar,Earphone Mini,820000,1.0,Bank Transfer
+T07458,2025-09-05,Rizky Lubis,Surabaya,Chili Sauce Premium,55000,1.0,COD
+T09894,2025-12-26,Kartika Halim,YOGYAKARTA,Blender Premium,Rp 251.000,,COD
+T04195,26/02/2025,Putri Permata,MEDAN,Chili Sauce Premium,55000,2.0,COD
+T07883,2025-09-26,Lestari Firmansyah,SURABAYA,Shoes Mini,Rp 356.000,3.0,Bank Transfer
+T07912,2025-09-27,Ayu Gunawan,semarang,Face Wash Basic,Rp 41.000,3.0,E-Wallet
+T07897,2025-09-26,Adi Wijaya,jakarta,Jacket Mini,Rp 362.000,3.0,COD
+T00037,08/01/2024,Tono Nasution,Jakarta,Perfume Mini,Rp 223.000,1.0,COD
+T03280,14/12/2024,Dian Nasution,Surabaya,Dress Plus,400000,1.0,E-Wallet
+T06766,27/07/2025,Indah Halim,denpasar,Lipstick Premium,Rp 91.000,3.0,Bank Transfer
+T04732,2025-03-20,Nanda Permata,Yogyakarta,Chili Sauce Premium,Rp 55.000,1.0,Credit Card
+T00291,2024-02-28,Kartika Halim,YOGYAKARTA,Power Bank Plus,Rp 1.445.000,2.0,Bank Transfer
+T01356,2024-06-27,Kartika Anggraini,Makassar,Keyboard Plus,884000,2.0,E-Wallet
+T03413,2024-12-22,Ayu Siregar,Makassar,Power Bank Premium,1484000,2.0,COD
+T04857,25/03/2025,Hadi Wijaya,Jkt,Serum Mini,Rp 225.000,2.0,Bank Transfer
+T02190,2024-09-19,Adi Firmansyah,BANDUNG,Keyboard Plus,884000,4.0,COD
+T07619,2025-09-12,Putri Hidayat,Jakarta,Blender Plus,381000,3.0,Bank Transfer
+T03502,31/12/2024,Fajar Gunawan,Surabaya,Dress Basic,122000,1.0,
+T05767,2025-05-25,Ayu Halim, Semarang ,Bed Sheet Plus,Rp 492.000,1.0,E-Wallet
+T04641,2025-03-16,Kartika Nasution,Bandung,Chips Plus,Rp 64.000,4.0,Credit Card
+T09644,2025-12-13,Budi Firmansyah,Jakarta,Blender Premium,Rp 251.000,,Bank Transfer
+T05636,2025-05-16,Nanda Wibowo,Semarang,Lamp Premium,Rp 159.000,1.0,Bank Transfer
+T05765,25/05/2025,Putri Anggraini,Medan,Earphone Basic,Rp 709.000,1.0,E-Wallet
+T08962,2025-11-14,Hadi Nasution,Jkt,Chips Plus,64000,2.0,Bank Transfer
+T02146,2024-09-15,Bayu Hidayat,Jakarta,Shirt Plus,Rp 408.000,1.0,E-Wallet
+T01255,2024-06-16,Agus Purnama,Bandung,Chili Sauce Premium,55000,,Credit Card
+T07931,2025-09-28,Indah Kurniawan,Medan,Honey Premium,Rp 98.000,3.0,COD
+T02111,11/09/2024,Bayu Lubis,bandung,Speaker Mini,Rp 216.000,2.0,E-Wallet
+T07624,2025-09-13,Citra Hidayat,BANDUNG,Pants Premium,343000,1.0,E-Wallet
+T02803,2024-11-10,Gita Hidayat, Bandung ,Dress Mini,188000,1.0,Credit Card
+T00077,2024-01-17,Nanda Setiawan,SEMARANG,Dress Mini,Rp 188.000,3.0,Credit Card
+T08079,04/10/2025,Dian Gunawan,Semarang,Jacket Premium,Rp 390.000,1.0,COD
+T02686,2024-10-30,Maya Pratama,,Chips Basic,Rp 66.000,1.0,
+T06429,2025-07-07,Dewi Wibowo,Jakarta,Dress Plus,400000,2.0,E-Wallet
+T05063,2025-04-07,Gita Rahayu,jakarta,Power Bank Basic,1070000,3.0,Bank Transfer
+T08947,13/11/2025,Bayu Permata,,Perfume Plus,100000,3.0,E-Wallet
+T07167,2025-08-21,Dewi Purnama,Jakarta,Lamp Premium,159000,-1.0,E-Wallet
+T06622,19/07/2025,Tono Siregar, Jakarta ,Dress Mini,188000,2.0,COD
+T01742,05/08/2024,Ayu Permata, Surabaya ,Shirt Plus,408000,1.0,E-Wallet
+T01473,2024-07-10,Rizky Kurniawan,Surabaya,Shoes Premium,383000,1.0,E-Wallet
+T00684,2024-04-06,Kartika Wijaya,Bandung,Serum Mini,225000,1.0,Bank Transfer
+T06298,2025-06-29,Gita Gunawan,bandung,Earphone Basic,709000,2.0,E-Wallet
+T04437,2025-03-08,Fajar Gunawan, Surabaya ,Face Wash Mini,Rp 95.000,1.0,E-Wallet
+T06330,01/07/2025,Agus Hidayat,,Lamp Plus,Rp 129.000,2.0,Bank Transfer
+T00102,2024-01-23,Lestari Anggraini,yogyakarta,Dates Premium,Rp 115.000,3.0,
+T02946,2024-11-19,Indah Pratama,BANDUNG,Jacket Mini,Rp 362.000,1.0,Credit Card
+T06078,2025-06-15,Agus Nasution,Jakarta,Chili Sauce Premium,55000,1.0,COD
+T09239,2025-11-29,Ayu Wijaya,Semarang,Perfume Mini,223000,2.0,Bank Transfer
+T09448,2025-12-08,Indah Firmansyah,MAKASSAR,Keyboard Mini,Rp 298.000,2.0,E-Wallet
+T05099,09/04/2025,Bayu Permata,Denpasar,Earphone Premium,Rp 1.120.000,2.0,Bank Transfer
+T08700,05/11/2025,Lestari Anggraini,Semarang,Shirt Mini,Rp 258.000,2.0,COD
+T02856,2024-11-11,Fajar Saputra,Jakarta,Coffee Plus,135000,1.0,
+T03551,2025-01-04,Putri Susanto,Denpasar,Pants Plus,310000,1.0,Bank Transfer
+T07078,2025-08-16,Wulan Permata,Bandung,Chili Sauce Basic,Rp 27.000,1.0,Bank Transfer
+T01714,2024-08-01,Maya Purnama, Jakarta ,Dates Premium,Rp 115.000,2.0,E-Wallet
+T01624,2024-07-24,Wulan Kurniawan,Jakarta,Keyboard Plus,884000,2.0,
+T08108,2025-10-06,Bayu Wijaya,JAKARTA,Dress Plus,Rp 400.000,2.0,Bank Transfer
+T08208,2025-10-10,Tono Pratama, Makassar ,Chips Basic,Rp 66.000,1.0,COD
+T00625,2024-04-01,Hadi Lubis,Semarang,Dates Basic,Rp 58.000,2.0,E-Wallet
+T04871,2025-03-26,Hadi Halim,surabaya,Perfume Plus,Rp 100.000,,Bank Transfer
+T00451,18/03/2024,Hadi Siregar,Jkt,Shirt Plus,408000,4.0,E-Wallet
+T08002,01/10/2025,Bayu Gunawan,Denpasar,Dress Basic,Rp 122.000,1.0,COD
+T02311,2024-09-29,Lestari Firmansyah,SURABAYA,Earphone Basic,709000,2.0,Bank Transfer
+T05799,2025-05-28,Ayu Permata, Surabaya ,Smartwatch Mini,Rp 359.000,4.0,COD
+T00583,2024-03-30,Putri Rahayu, Medan ,Shoes Premium,383000,1.0,
+T03596,09/01/2025,Budi Halim,Yogyakarta,Power Bank Mini,Rp 1.391.000,2.0,COD
+T07457,2025-09-05,Maya Pratama, Jakarta ,Speaker Premium,Rp 1.281.000,2.0,Bank Transfer
+T01200,2024-06-11,Indah Halim, Denpasar ,Perfume Basic,Rp 98.000,500.0,COD
+T00511,23/03/2024,Putri Rahayu,BANDUNG,Bed Sheet Premium,493000,2.0,Bank Transfer
+T08848,2025-11-11,Hadi Rahayu, Semarang ,Honey Premium,Rp 98.000,1.0,E-Wallet
+T06626,2025-07-19,Wulan Anggraini,,Blender Basic,388000,1.0,Bank Transfer
+T04873,2025-03-26,Dewi Permata,surabaya,Pan Plus,Rp 271.000,3.0,COD
+T03772,2025-01-24,Fitri Firmansyah,Denpasar,Speaker Premium,Rp 1.281.000,2.0,COD
+T05827,2025-05-30,Yusuf Setiawan,Jakarta,Serum Mini,Rp 225.000,2.0,COD
+T01517,2024-07-14,Tono Susanto,MAKASSAR,Jacket Basic,440000,4.0,E-Wallet
+T02234,2024-09-22,Indah Nugroho,Surabaya,Lamp Plus,129000,2.0,E-Wallet
+T01863,2024-08-16,Joko Pratama,SEMARANG,Face Wash Premium,Rp 84.000,3.0,E-Wallet
+T04113,2025-02-19,Wulan Rahayu,Jakarta,Shoes Premium,Rp 383.000,1.0,E-Wallet
+T09976,2025-12-30,Gita Pratama, Bandung ,Pan Plus,Rp 271.000,,COD
+T04752,21/03/2025,Wulan Lubis,Denpasar,Jacket Mini,Rp 362.000,3.0,Bank Transfer
+T00873,2024-04-30,Gita Hidayat,Jakarta,Face Wash Premium,84000,1.0,E-Wallet
+T05310,2025-04-25,Adi Rahayu,,Sunscreen Plus,Rp 53.000,1.0,E-Wallet
+T09149,2025-11-24,Joko Saputra,Makassar,Face Wash Mini,95000,1.0,
+T06729,2025-07-25,Rina Susanto,YOGYAKARTA,Pants Mini,Rp 415.000,2.0,E-Wallet
+T06232,2025-06-24,Dewi Purnama,,Lamp Mini,411000,1.0,COD
+T04368,2025-03-06,Putri Siregar,SEMARANG,Bed Sheet Plus,492000,1.0,E-Wallet
+T05273,22/04/2025,Agus Nasution,Jkt,Face Wash Premium,84000,1.0,E-Wallet
+T07111,2025-08-18,Budi Wibowo,Makassar,Chili Sauce Premium,55000,2.0,Bank Transfer
+T09040,18/11/2025,Joko Siregar,Bandung,Shirt Plus,Rp 408.000,1.0,E-Wallet
+T07655,2025-09-14,Gita Susanto,Jakarta,Perfume Basic,Rp 98.000,2.0,
+T00972,2024-05-10,Rina Purnama,Surabaya,Face Wash Mini,Rp 95.000,1.0,COD
+T06631,2025-07-19,Eka Susanto,Yogyakarta,Keyboard Plus,884000,3.0,COD
+T06978,2025-08-10,Budi Wibowo,Makassar,Shirt Premium,Rp 202.000,2.0,E-Wallet
+T00857,2024-04-28,Fitri Firmansyah,Denpasar,Chips Plus,Rp 64.000,3.0,
+T04024,2025-02-11,Putri Hidayat,Bandung,Shoes Premium,383000,1.0,COD
+T06148,2025-06-19,Joko Pratama,Medan,Blender Basic,Rp 388.000,1.0,Bank Transfer
+T08661,2025-11-02,Rina Siregar,Medan,Bed Sheet Mini,Rp 74.000,3.0,E-Wallet
+T00361,2024-03-10,Fajar Saputra,Denpasar,Honey Basic,40000,1.0,COD
+T05029,2025-04-04,Indah Gunawan,Jkt,Jacket Basic,Rp 440.000,1.0,
+T06609,2025-07-18,Budi Saputra,surabaya,Face Wash Basic,41000,2.0,COD
+T06998,11/08/2025,Lestari Anggraini,Yogyakarta,Smartwatch Mini,Rp 359.000,2.0,Bank Transfer
+T00922,05/05/2024,Hadi Rahayu,Jakarta,Smartwatch Plus,Rp 1.102.000,1.0,Bank Transfer
+T05504,07/05/2025,Fitri Maharani, Bandung ,Speaker Premium,Rp 1.281.000,2.0,Credit Card
+T08081,2025-10-05,Sari Maharani,Jkt,Keyboard Basic,Rp 973.000,1.0,Credit Card
+T08206,10/10/2025,Kartika Firmansyah,SURABAYA,Shirt Plus,Rp 408.000,1.0,Bank Transfer
+T00743,13/04/2024,Indah Kurniawan,Medan,Earphone Basic,Rp 709.000,1.0,
+T05305,25/04/2025,Budi Setiawan,semarang,Honey Basic,Rp 40.000,1.0,E-Wallet
+T03040,2024-11-28,Hadi Wijaya,jakarta,Dress Mini,Rp 188.000,3.0,E-Wallet
+T02214,2024-09-21,Yusuf Lubis,Jakarta,Dress Premium,Rp 207.000,3.0,E-Wallet
+T05494,2025-05-06,Gita Susanto, Surabaya ,Coffee Mini,44000,2.0,Bank Transfer
+T06871,03/08/2025,Joko Purnama,surabaya,Sunscreen Premium,Rp 162.000,2.0,Bank Transfer
+T06907,2025-08-05,Joko Nasution,denpasar,Lipstick Premium,91000,1.0,E-Wallet
+T00305,2024-03-02,Rizky Gunawan,Bandung,Smartwatch Mini,Rp 359.000,600.0,Bank Transfer
+T02909,2024-11-17,Adi Susanto,Medan,Serum Premium,177000,1.0,E-Wallet
+T06497,12/07/2025,Maya Firmansyah,Semarang,Shoes Premium,383000,1.0,Bank Transfer
+T01594,2024-07-21,Rina Siregar,Medan,Serum Mini,225000,,E-Wallet
+T00714,2024-04-09,Ayu Purnama,,Keyboard Mini,Rp 298.000,1.0,E-Wallet
+T00015,04/01/2024,Budi Setiawan, Jakarta ,Chips Premium,Rp 55.000,1.0,
+T05171,2025-04-15,Kartika Permata,DENPASAR,Power Bank Basic,Rp 1.070.000,1.0,E-Wallet
+T04823,24/03/2025,Hadi Hidayat,Surabaya,Power Bank Plus,1445000,1.0,COD
+T00331,2024-03-06,Eka Saputra,Jkt,Pan Basic,Rp 471.000,1.0,Bank Transfer
+T02166,2024-09-16,Budi Kurniawan,Jakarta,Perfume Premium,65000,1.0,Bank Transfer
+T09858,25/12/2025,Indah Firmansyah,MAKASSAR,Dates Basic,58000,1.0,E-Wallet
+T03709,2025-01-18,Putri Permata,MEDAN,Face Wash Premium,Rp 84.000,2.0,E-Wallet
+T08502,2025-10-25,Bayu Saputra,Yogyakarta,Honey Premium,Rp 98.000,1.0,
+T06591,2025-07-17,Hadi Nasution,Jakarta,Chili Sauce Premium,55000,3.0,
+T07073,2025-08-16,Agus Rahayu,Jakarta,Shelf Plus,573000,,Bank Transfer
+T07637,2025-09-13,Dewi Rahayu,Bandung,Dates Premium,115000,2.0,
+T05786,26/05/2025,Bayu Halim,Bandung,Keyboard Plus,Rp 884.000,2.0,E-Wallet
+T02499,2024-10-12,Dian Permata,Jakarta,Lamp Premium,Rp 159.000,1.0,Bank Transfer
+T02869,2024-11-13,Dian Halim,Semarang,Lipstick Premium,Rp 91.000,3.0,Bank Transfer
+T07792,2025-09-21,Nanda Nasution,Yogyakarta,Smartwatch Premium,Rp 458.000,1.0,E-Wallet
+T02587,2024-10-20,Wulan Wibowo,SEMARANG,Chips Plus,64000,3.0,Bank Transfer
+T01181,2024-06-09,Bayu Rahayu,denpasar,Bed Sheet Premium,493000,2.0,COD
+T00966,09/05/2024,Adi Wijaya,Jakarta,Jacket Premium,Rp 390.000,2.0,E-Wallet
+T09039,2025-11-18,Joko Siregar,BANDUNG,Sunscreen Basic,171000,,Bank Transfer
+T04837,25/03/2025,Indah Firmansyah,Makassar,Dress Mini,Rp 188.000,1.0,COD
+T05803,2025-05-28,Dian Hidayat,Surabaya,Chili Sauce Basic,27000,2.0,COD
+T05551,10/05/2025,Adi Wijaya,Jakarta,Bed Sheet Mini,Rp 74.000,1.0,Credit Card
+T00319,2024-03-04,Gita Lubis,,Keyboard Basic,973000,3.0,Bank Transfer
+T07743,18/09/2025,Hadi Rahayu,Jakarta,Pan Plus,Rp 271.000,2.0,Bank Transfer
+T06034,2025-06-12,Putri Maharani,YOGYAKARTA,Chips Premium,Rp 55.000,1.0,
+T06691,2025-07-22,Dewi Nugroho,Bandung,Shoes Premium,Rp 383.000,2.0,E-Wallet
+T07033,2025-08-13,Adi Wijaya,Jakarta,Serum Mini,Rp 225.000,2.0,E-Wallet
+T02927,2024-11-18,Yusuf Nugroho,Jkt,Earphone Mini,Rp 820.000,1.0,E-Wallet
+T09921,27/12/2025,Eka Kurniawan,,Pants Basic,Rp 264.000,2.0,E-Wallet
+T01124,02/06/2024,Hadi Wijaya,,Honey Premium,Rp 98.000,1.0,E-Wallet
+T03993,2025-02-09,Rizky Kurniawan,Denpasar,Shoes Premium,Rp 383.000,3.0,E-Wallet
+T09187,26/11/2025,Budi Maharani,SURABAYA,Pants Plus,Rp 310.000,2.0,Bank Transfer
+T05482,05/05/2025,Citra Firmansyah,Jakarta,Blender Basic,Rp 388.000,2.0,E-Wallet
+T03313,2024-12-16,Dian Halim,Surabaya,Blender Premium,251000,2.0,E-Wallet
+T08024,02/10/2025,Sari Nasution,Bandung,Chips Premium,Rp 55.000,1.0,E-Wallet
+T08175,2025-10-09,Sari Maharani,Jakarta,Blender Basic,388000,,
+T02628,24/10/2024,Rina Siregar, Medan ,Dates Premium,Rp 115.000,1.0,E-Wallet
+T00094,21/01/2024,Fajar Saputra,DENPASAR,Face Wash Premium,Rp 84.000,2.0,COD
+T05732,2025-05-22,Citra Firmansyah,Jakarta,Dress Premium,Rp 207.000,1.0,Bank Transfer
+T00253,2024-02-21,Yusuf Pratama,JAKARTA,Face Wash Plus,107000,2.0,E-Wallet
+T06940,2025-08-08,Indah Pratama,bandung,Dates Plus,Rp 53.000,1.0,Bank Transfer
+T07540,09/09/2025,Budi Rahayu,surabaya,Power Bank Basic,1070000,1.0,Credit Card
+T04295,2025-03-02,Dewi Purnama,SEMARANG,Earphone Basic,709000,1.0,COD
+T06968,09/08/2025,Hadi Siregar,JAKARTA,Chili Sauce Premium,Rp 55.000,1.0,
+T09101,2025-11-21,Fitri Firmansyah,DENPASAR,Shoes Premium,383000,2.0,
+T03384,2024-12-21,Maya Maharani,,Perfume Basic,Rp 98.000,1.0,E-Wallet
+T06844,2025-08-01,Rizky Gunawan,DENPASAR,Chili Sauce Premium,55000,1.0,E-Wallet
+T07333,2025-08-30,Hadi Wijaya,JAKARTA,Shirt Plus,Rp 408.000,1.0,E-Wallet
+T04542,2025-03-12,Wulan Wijaya,BANDUNG,Shoes Premium,383000,2.0,Credit Card
+T06301,29/06/2025,Nanda Wibowo,semarang,Speaker Premium,1281000,1.0,E-Wallet
+T09089,2025-11-21,Dian Pratama, Makassar ,Lamp Basic,565000,2.0,COD
+T08931,12/11/2025,Nanda Nasution,Yogyakarta,Shirt Plus,408000,1.0,E-Wallet
+T00266,2024-02-24,Lestari Firmansyah,Surabaya,Earphone Basic,Rp 709.000,3.0,Bank Transfer
+T01414,2024-07-03,Dewi Purnama, Semarang ,Speaker Premium,1281000,2.0,E-Wallet
+T01964,2024-08-28,Wulan Anggraini,yogyakarta,Earphone Basic,709000,1.0,E-Wallet
+T06795,29/07/2025,Dian Anggraini,bandung,Face Wash Plus,107000,2.0,
+T09190,2025-11-26,Lestari Wijaya,makassar,Speaker Mini,Rp 216.000,1.0,
+T08468,2025-10-23,Wulan Siregar,Semarang,Honey Basic,Rp 40.000,1.0,
+T06600,2025-07-17,Joko Gunawan,,Blender Basic,Rp 388.000,1.0,Credit Card
+T05333,2025-04-26,Indah Pratama,Bandung,Honey Premium,98000,,E-Wallet
+T04123,2025-02-20,Dian Nugroho,Surabaya,Dress Mini,188000,1.0,Credit Card
+T01209,2024-06-11,Gita Permata,DENPASAR,Earphone Premium,1120000,3.0,Bank Transfer
+T05324,2025-04-26,Joko Gunawan,BANDUNG,Shoes Mini,Rp 356.000,2.0,COD
+T05545,2025-05-10,Fajar Gunawan,Surabaya,Shirt Premium,Rp 202.000,1.0,COD
+T07217,23/08/2025,Fitri Siregar,Makassar,Chili Sauce Premium,55000,2.0,Credit Card
+T02345,2024-10-02,Dian Halim,Semarang,Speaker Mini,Rp 216.000,1.0,Bank Transfer
+T05206,2025-04-17,Putri Halim,Medan,Shirt Premium,Rp 202.000,2.0,E-Wallet
+T09702,2025-12-16,Bayu Firmansyah,,Chips Premium,Rp 55.000,1.0,COD
+T05736,2025-05-23,Putri Hidayat,Jakarta,Shoes Basic,Rp 194.000,2.0,Bank Transfer
+T08695,2025-11-05,Nanda Lubis,Jakarta,Face Wash Mini,Rp 95.000,3.0,Bank Transfer
+T07829,22/09/2025,Indah Saputra,medan,Honey Premium,98000,3.0,Credit Card
+T04814,2025-03-24,Bayu Hidayat,Jakarta,Chili Sauce Premium,Rp 55.000,1.0,E-Wallet
+T09861,2025-12-25,Hadi Firmansyah,Surabaya,Lipstick Plus,207000,4.0,E-Wallet
+T06081,15/06/2025,Ayu Setiawan,jakarta,Face Wash Mini,Rp 95.000,2.0,COD
+T06635,2025-07-19,Fajar Pratama,DENPASAR,Face Wash Mini,Rp 95.000,2.0,Bank Transfer
+T00089,2024-01-20,Ayu Permata,Bandung,Dress Plus,Rp 400.000,1.0,E-Wallet
+T00994,13/05/2024,Maya Pratama,Jakarta,Lipstick Premium,Rp 91.000,2.0,E-Wallet
+T02674,2024-10-29,Hadi Hidayat,Bandung,Coffee Mini,Rp 44.000,1.0,COD
+T02099,2024-09-09,Budi Wijaya,Denpasar,Chili Sauce Premium,Rp 55.000,2.0,Bank Transfer
+T08337,2025-10-16,Wulan Siregar, Bandung ,Pants Mini,415000,1.0,Bank Transfer
+T07750,2025-09-18,Lestari Purnama,Denpasar,Chips Plus,Rp 64.000,1.0,Credit Card
+T03899,2025-02-03,Lestari Nugroho,Jkt,Coffee Basic,Rp 44.000,1.0,Bank Transfer
+T01563,2024-07-18,Hadi Wijaya,Jakarta,Smartwatch Basic,789000,,E-Wallet
+T00851,2024-04-28,Wulan Anggraini,DENPASAR,Speaker Mini,Rp 216.000,1.0,COD
+T01732,2024-08-04,Sari Nugroho,Bandung,Chips Plus,Rp 64.000,1.0,
+T07494,07/09/2025,Budi Hidayat,Jkt,Smartwatch Premium,Rp 458.000,1.0,E-Wallet
+T05054,2025-04-06,Hadi Wijaya,Jakarta,Bed Sheet Premium,493000,2.0,COD
+T01489,2024-07-11,Citra Halim,Yogyakarta,Blender Basic,388000,,Bank Transfer
+T02479,2024-10-10,Wulan Firmansyah,Jakarta,Jacket Premium,Rp 390.000,2.0,Credit Card
+T04186,2025-02-25,Budi Firmansyah,makassar,Dress Premium,Rp 207.000,1.0,COD
+T02907,2024-11-17,Rina Siregar,MEDAN,Dress Mini,Rp 188.000,2.0,
+T09367,06/12/2025,Wulan Wibowo,Semarang,Speaker Premium,1281000,1.0,E-Wallet
+T00260,2024-02-23,Agus Saputra,medan,Honey Basic,Rp 40.000,1.0,COD
+T06177,2025-06-21,Bayu Lubis,Bandung,Jacket Basic,Rp 440.000,2.0,COD
+T09177,25/11/2025,Sari Kurniawan,Medan,Dress Mini,188000,1.0,E-Wallet
+T08440,21/10/2025,Maya Anggraini,JAKARTA,Smartwatch Plus,Rp 1.102.000,1.0,Bank Transfer
+T04398,2025-03-07,Budi Saputra,surabaya,Sunscreen Basic,Rp 171.000,3.0,COD
+T03062,2024-11-30,Rina Siregar,Medan,Pan Mini,Rp 265.000,,E-Wallet
+T00304,02/03/2024,Fajar Firmansyah,Semarang,Blender Basic,Rp 388.000,1.0,E-Wallet
+T04049,2025-02-13,Putri Firmansyah,Jakarta,Speaker Plus,297000,1.0,E-Wallet
+T01248,2024-06-15,Hadi Hidayat,Jakarta,Smartwatch Premium,Rp 458.000,3.0,E-Wallet
+T08895,2025-11-11,Agus Hidayat,Jakarta,Pants Mini,Rp 415.000,,Bank Transfer
+T01374,2024-06-29,Lestari Firmansyah,,Honey Premium,Rp 98.000,1.0,Bank Transfer
+T00081,2024-01-18,Dian Anggraini,Medan,Blender Premium,251000,1.0,Bank Transfer
+T04363,2025-03-06,Yusuf Nugroho,jakarta,Earphone Basic,Rp 709.000,2.0,E-Wallet
+T00316,2024-03-04,Wulan Rahayu,Medan,Speaker Premium,Rp 1.281.000,1.0,
+T01569,2024-07-19,Agus Saputra,Medan,Power Bank Basic,1070000,1.0,Bank Transfer
+T04673,2025-03-17,Fitri Maharani,Bandung,Chili Sauce Premium,55000,1.0,Bank Transfer
+T04387,2025-03-07,Dewi Wibowo,Jakarta,Speaker Premium,Rp 1.281.000,1.0,Bank Transfer
+T05507,07/05/2025,Sari Anggraini,Jakarta,Jacket Mini,362000,2.0,Bank Transfer
+T08305,14/10/2025,Citra Maharani,JAKARTA,Dates Mini,Rp 72.000,2.0,E-Wallet
+T06969,2025-08-09,Adi Permata,Semarang,Lipstick Plus,207000,3.0,Bank Transfer
+T08576,2025-10-29,Agus Hidayat,Jakarta,Earphone Premium,Rp 1.120.000,1.0,Credit Card
+T04072,2025-02-16,Indah Nugroho,surabaya,Earphone Basic,Rp 709.000,2.0,Credit Card
+T07967,29/09/2025,Agus Rahayu,JAKARTA,Shoes Premium,Rp 383.000,4.0,E-Wallet
+T09730,18/12/2025,Wulan Maharani,Semarang,Perfume Basic,Rp 98.000,3.0,E-Wallet
+T02305,2024-09-28,Eka Kurniawan,Jakarta,Shoes Premium,Rp 383.000,3.0,E-Wallet
+T08758,2025-11-07,Fitri Nasution,Surabaya,Pants Plus,Rp 310.000,1.0,Bank Transfer
+T06688,2025-07-22,Bayu Susanto,Jkt,Keyboard Plus,884000,1.0,Bank Transfer
+T08311,2025-10-14,Citra Firmansyah, Surabaya ,Dress Plus,Rp 400.000,1.0,E-Wallet
+T01766,2024-08-08,Hadi Wijaya,Jakarta,Keyboard Plus,884000,1.0,COD
+T00109,2024-01-23,Rina Siregar,Medan,Speaker Premium,Rp 1.281.000,1.0,Credit Card
+T02288,2024-09-27,Hadi Anggraini, Surabaya ,Pan Premium,Rp 553.000,2.0,Bank Transfer
+T09897,2025-12-26,Fitri Maharani,bandung,Power Bank Mini,1391000,2.0,COD
+T03663,2025-01-14,Adi Wijaya,Jkt,Dress Premium,207000,2.0,
+T00953,2024-05-08,Budi Kurniawan,Jakarta,Shirt Mini,Rp 258.000,1.0,
+T03020,2024-11-26,Adi Permata,Semarang,Dates Basic,Rp 58.000,1.0,COD
+T01794,2024-08-10,Eka Nasution,Jakarta,Honey Basic,Rp 40.000,3.0,E-Wallet
+T00264,2024-02-23,Budi Setiawan,Jakarta,Dates Premium,Rp 115.000,2.0,E-Wallet
+T05596,2025-05-13,Indah Setiawan,Yogyakarta,Perfume Mini,223000,2.0,COD
+T06218,23/06/2025,Joko Siregar,BANDUNG,Perfume Plus,100000,1.0,Bank Transfer
+T03922,2025-02-04,Sari Gunawan,Bandung,Earphone Premium,1120000,4.0,Bank Transfer
+T03078,30/11/2024,Yusuf Lubis,Surabaya,Bed Sheet Plus,Rp 492.000,1.0,E-Wallet
+T03974,08/02/2025,Citra Firmansyah,Jakarta,Earphone Plus,Rp 151.000,2.0,E-Wallet
+T07445,2025-09-05,Wulan Maharani,Semarang,Blender Premium,Rp 251.000,2.0,COD
+T08721,06/11/2025,Hadi Wijaya,jakarta,Smartwatch Plus,Rp 1.102.000,2.0,E-Wallet
+T04081,2025-02-16,Hadi Nasution,Jakarta,Chips Plus,Rp 64.000,2.0,E-Wallet
+T05749,24/05/2025,Lestari Hidayat, Denpasar ,Dress Basic,122000,1.0,Credit Card
+T00246,2024-02-20,Nanda Wijaya,Yogyakarta,Face Wash Mini,Rp 95.000,1.0,
+T05332,2025-04-26,Agus Kurniawan,Medan,Serum Premium,177000,1.0,E-Wallet
+T08828,2025-11-10,Rizky Hidayat,Bandung,Honey Premium,98000,2.0,E-Wallet
+T01579,2024-07-20,Dian Gunawan,Jakarta,Dress Basic,122000,1.0,COD
+T09412,2025-12-07,Fajar Firmansyah,Semarang,Chips Premium,Rp 55.000,2.0,E-Wallet
+T09476,2025-12-09,Joko Nasution,Medan,Chili Sauce Premium,Rp 55.000,1.0,Bank Transfer
+T08385,18/10/2025,Gita Firmansyah,JAKARTA,Face Wash Premium,Rp 84.000,3.0,E-Wallet
+T04253,2025-03-01,Maya Saputra,semarang,Honey Mini,20000,1.0,Credit Card
+T07647,14/09/2025,Lestari Halim,jakarta,Chili Sauce Mini,Rp 18.000,1.0,E-Wallet
+T08533,2025-10-26,Wulan Rahayu,Jakarta,Chili Sauce Premium,Rp 55.000,2.0,Bank Transfer
+T04339,2025-03-05,Agus Maharani,Makassar,Dress Basic,122000,1.0,Bank Transfer
+T09215,2025-11-28,Rizky Wibowo,Jakarta,Keyboard Plus,Rp 884.000,4.0,COD
+T06728,2025-07-25,Putri Maharani,Yogyakarta,Blender Premium,251000,,E-Wallet
+T04872,26/03/2025,Agus Nasution,JAKARTA,Serum Mini,Rp 225.000,1.0,E-Wallet
+T01262,17/06/2024,Dewi Siregar,Jakarta,Shoes Premium,383000,,Bank Transfer
+T09785,2025-12-20,Yusuf Saputra,Medan,Shelf Plus,Rp 573.000,3.0,E-Wallet
+T05675,2025-05-19,Dewi Permata,Surabaya,Smartwatch Plus,Rp 1.102.000,3.0,COD
+T07950,2025-09-28,Agus Pratama,Semarang,Blender Premium,Rp 251.000,2.0,E-Wallet
+T09734,2025-12-18,Yusuf Kurniawan,yogyakarta,Honey Premium,98000,1.0,COD
+T01316,2024-06-23,Bayu Pratama,Bandung,Keyboard Plus,884000,2.0,E-Wallet
+T06898,04/08/2025,Joko Setiawan,Semarang,Bed Sheet Basic,Rp 479.000,2.0,
+T05852,31/05/2025,Rina Hidayat,Jakarta,Smartwatch Basic,789000,1.0,Bank Transfer
+T08697,05/11/2025,Joko Nasution,MEDAN,Dates Premium,115000,1.0,E-Wallet
+T07416,2025-09-03,Ayu Kurniawan,bandung,Face Wash Plus,Rp 107.000,2.0,Bank Transfer
+T07501,2025-09-08,Fajar Pratama,Denpasar,Lipstick Basic,Rp 211.000,1.0,E-Wallet
+T07643,2025-09-13,Eka Kurniawan,bandung,Lipstick Basic,Rp 211.000,1.0,COD
+T01191,09/06/2024,Rizky Gunawan,Yogyakarta,Chips Plus,Rp 64.000,2.0,Bank Transfer
+T09318,2025-12-03,Citra Susanto,Yogyakarta,Lamp Plus,Rp 129.000,1.0,E-Wallet
+T04338,2025-03-05,Adi Rahayu,Semarang,Smartwatch Basic,Rp 789.000,1.0,E-Wallet
+T08582,2025-10-29,Gita Halim,Surabaya,Smartwatch Plus,1102000,1.0,E-Wallet
+T00734,2024-04-13,Joko Siregar,Bandung,Chips Premium,Rp 55.000,2.0,E-Wallet
+T04900,2025-03-27,Indah Nugroho,denpasar,Sunscreen Premium,Rp 162.000,1.0,Bank Transfer
+T09002,2025-11-16,Eka Anggraini,JAKARTA,Pants Premium,Rp 343.000,2.0,E-Wallet
+T00334,2024-03-06,Citra Halim,Semarang,Perfume Basic,Rp 98.000,2.0,E-Wallet
+T01189,09/06/2024,Ayu Nugroho,Yogyakarta,Lamp Plus,Rp 129.000,4.0,COD
+T03338,2024-12-18,Gita Anggraini,Medan,Lamp Plus,Rp 129.000,2.0,Bank Transfer
+T01659,2024-07-27,Gita Maharani,Denpasar,Chili Sauce Premium,55000,3.0,E-Wallet
+T09773,2025-12-20,Dian Nasution, Jakarta ,Perfume Premium,65000,3.0,Bank Transfer
+T00032,2024-01-07,Rina Purnama,Denpasar,Perfume Basic,98000,,Bank Transfer
+T08342,2025-10-16,Kartika Susanto,Jakarta,Earphone Mini,Rp 820.000,1.0,
+T03835,29/01/2025,Eka Kurniawan, Jakarta ,Coffee Mini,Rp 44.000,1.0,Bank Transfer
+T02068,2024-09-08,Gita Lubis,Denpasar,Shoes Mini,356000,3.0,COD
+T07508,2025-09-08,Indah Wijaya,Semarang,Perfume Basic,98000,2.0,COD
+T08898,2025-11-11,Agus Setiawan,Makassar,Lipstick Premium,Rp 91.000,3.0,Credit Card
+T07437,2025-09-04,Putri Hidayat,Bandung,Jacket Mini,362000,1.0,COD
+T09754,2025-12-19,Citra Rahayu, Medan ,Shirt Premium,202000,2.0,E-Wallet
+T05199,16/04/2025,Kartika Gunawan,,Honey Premium,Rp 98.000,1.0,E-Wallet
+T02886,2024-11-15,Eka Anggraini,Jakarta,Face Wash Premium,Rp 84.000,1.0,COD
+T08763,08/11/2025,Joko Susanto,Denpasar,Sunscreen Premium,Rp 162.000,2.0,Bank Transfer
+T02150,15/09/2024,Ayu Susanto,Denpasar,Chili Sauce Mini,Rp 18.000,1.0,Bank Transfer
+T01184,2024-06-09,Hadi Lubis, Semarang ,Chili Sauce Basic,27000,2.0,E-Wallet
+T04004,2025-02-10,Rina Lubis,BANDUNG,Coffee Mini,44000,1.0,E-Wallet
+T05333,2025-04-26,Indah Pratama,Bandung,Honey Premium,98000,,E-Wallet
+T06002,2025-06-09,Adi Wijaya,Jakarta,Bed Sheet Premium,Rp 493.000,1.0,Bank Transfer
+T09732,2025-12-18,Wulan Rahayu, Jakarta ,Serum Mini,Rp 225.000,3.0,Bank Transfer
+T04709,2025-03-18,Fajar Gunawan,Surabaya,Shelf Plus,573000,3.0,E-Wallet
+T07751,2025-09-18,Rizky Anggraini,Jakarta,Speaker Premium,1281000,2.0,E-Wallet
+T04114,19/02/2025,Hadi Wijaya,Jakarta,Sunscreen Basic,Rp 171.000,3.0,E-Wallet
+T09172,25/11/2025,Indah Anggraini,JAKARTA,Power Bank Mini,Rp 1.391.000,2.0,COD
+T01156,05/06/2024,Dian Susanto,Yogyakarta,Serum Mini,225000,1.0,Bank Transfer
+T03335,18/12/2024,Adi Wijaya,Jakarta,Lipstick Basic,Rp 211.000,4.0,E-Wallet
+T07939,28/09/2025,Gita Gunawan,Bandung,Dress Plus,Rp 400.000,1.0,E-Wallet
+T09656,14/12/2025,Hadi Nasution,Jakarta,Jacket Premium,390000,2.0,E-Wallet
+T05522,08/05/2025,Dewi Wibowo,JAKARTA,Shoes Premium,383000,2.0,E-Wallet
+T03922,2025-02-04,Sari Gunawan,Bandung,Earphone Premium,1120000,4.0,Bank Transfer
+T01513,2024-07-14,Wulan Kurniawan,Jakarta,Dress Basic,Rp 122.000,1.0,E-Wallet
+T05083,08/04/2025,Wulan Firmansyah,SURABAYA,Blender Basic,388000,2.0,E-Wallet
+T01146,04/06/2024,Ayu Susanto,DENPASAR,Chili Sauce Premium,55000,1.0,E-Wallet
+T06253,26/06/2025,Fajar Gunawan,SURABAYA,Lipstick Premium,Rp 91.000,1.0,E-Wallet
+T08147,08/10/2025,Gita Lubis,Denpasar,Keyboard Plus,Rp 884.000,1.0,COD
+T01598,22/07/2024,Bayu Gunawan,JAKARTA,Lipstick Premium,Rp 91.000,3.0,
+T07455,05/09/2025,Dian Saputra,bandung,Bed Sheet Mini,Rp 74.000,2.0,E-Wallet
+T02261,2024-09-24,Agus Purnama,Bandung,Face Wash Premium,84000,2.0,Bank Transfer
+T02418,06/10/2024,Rina Kurniawan,,Shoes Premium,383000,4.0,Bank Transfer
+T09218,28/11/2025,Rina Hidayat,Jakarta,Dates Basic,58000,2.0,Bank Transfer
+T03315,2024-12-16,Rina Purnama,Surabaya,Smartwatch Basic,Rp 789.000,3.0,E-Wallet
+T00959,2024-05-09,Putri Permata,Medan,Blender Premium,Rp 251.000,3.0,Bank Transfer
+T01619,2024-07-23,Eka Saputra,BANDUNG,Face Wash Mini,95000,1.0,
+T07052,2025-08-14,Hadi Wijaya,Jakarta,Shirt Mini,Rp 258.000,1.0,Credit Card
+T01966,2024-08-28,Kartika Halim,Yogyakarta,Dress Mini,188000,1.0,Bank Transfer
+T09814,2025-12-22,Kartika Wijaya,bandung,Smartwatch Mini,359000,2.0,Bank Transfer
+T09710,17/12/2025,Budi Maharani,surabaya,Perfume Basic,98000,2.0,Bank Transfer
+T03147,2024-12-06,Fitri Purnama,Medan,Dress Mini,Rp 188.000,3.0,Credit Card
+T07221,2025-08-23,Bayu Lubis,makassar,Shoes Premium,Rp 383.000,2.0,
+T01731,2024-08-04,Rizky Lubis,Surabaya,Earphone Basic,Rp 709.000,2.0,E-Wallet
+T05360,28/04/2025,Indah Susanto,JAKARTA,Pants Premium,Rp 343.000,1.0,Bank Transfer
+T00004,2024-01-01,Gita Nugroho,Bandung,Bed Sheet Premium,Rp 493.000,1.0,Credit Card
+T00796,20/04/2024,Maya Purnama,jakarta,Face Wash Plus,Rp 107.000,1.0,COD
+T05806,2025-05-28,Hadi Nasution, Jakarta ,Jacket Mini,362000,4.0,Bank Transfer
+T07932,2025-09-28,Rina Maharani,BANDUNG,Earphone Basic,709000,2.0,E-Wallet
+T09156,2025-11-24,Kartika Wijaya,Bandung,Chips Plus,64000,1.0,Credit Card
+T03705,18/01/2025,Joko Wijaya,Bandung,Smartwatch Plus,1102000,1.0,Bank Transfer
+T05548,2025-05-10,Fajar Saputra,Jakarta,Dress Premium,Rp 207.000,,E-Wallet
+T09313,2025-12-02,Indah Gunawan,Jakarta,Sunscreen Plus,Rp 53.000,1.0,E-Wallet
+T02615,2024-10-23,Tono Gunawan,Bandung,Face Wash Premium,Rp 84.000,2.0,Bank Transfer
+T05422,2025-05-02,Adi Maharani,DENPASAR,Shelf Premium,Rp 208.000,3.0,E-Wallet
+T05886,01/06/2025,Wulan Anggraini,Yogyakarta,Face Wash Basic,Rp 41.000,2.0,COD
+T08104,05/10/2025,Dewi Siregar,Makassar,Pants Premium,Rp 343.000,1.0,Bank Transfer
+T05214,2025-04-17,Fitri Maharani,Bandung,Smartwatch Basic,789000,2.0,Credit Card
+T05270,2025-04-22,Rizky Nasution,Jakarta,Earphone Premium,Rp 1.120.000,3.0,COD
+T01609,22/07/2024,Sari Nugroho,bandung,Earphone Basic,Rp 709.000,2.0,COD
+T09413,2025-12-07,Ayu Gunawan,Semarang,Blender Premium,Rp 251.000,1.0,E-Wallet
+T06682,22/07/2025,Dian Halim,SURABAYA,Smartwatch Basic,789000,3.0,
+T05400,2025-05-01,Hadi Wijaya,,Earphone Basic,Rp 709.000,3.0,E-Wallet
+T08329,15/10/2025,Putri Gunawan,Semarang,Jacket Basic,440000,3.0,E-Wallet
+T04735,2025-03-20,Adi Permata,Semarang,Face Wash Plus,107000,1.0,
+T05703,2025-05-20,Fitri Maharani,Bandung,Coffee Plus,Rp 135.000,2.0,Bank Transfer
+T04868,26/03/2025,Rizky Wijaya,Yogyakarta,Pants Mini,Rp 415.000,1.0,COD
+T04451,2025-03-09,Budi Pratama,Jkt,Perfume Mini,223000,2.0,COD
+T08715,2025-11-05,Wulan Wijaya,BANDUNG,Chili Sauce Mini,18000,2.0,E-Wallet
+T04626,15/03/2025,Adi Permata,Semarang,Chili Sauce Premium,Rp 55.000,1.0,COD
+T06217,2025-06-23,Fajar Saputra, Denpasar ,Chili Sauce Premium,55000,1.0,Bank Transfer
+T09421,07/12/2025,Putri Permata,medan,Shirt Premium,202000,2.0,Bank Transfer
+T04093,2025-02-17,Adi Rahayu,Semarang,Speaker Premium,Rp 1.281.000,2.0,E-Wallet
+T00648,04/04/2024,Putri Hidayat,Bandung,Serum Mini,225000,3.0,
+T08363,2025-10-18,Adi Hidayat,Makassar,Pants Plus,310000,1.0,
+T04776,2025-03-22,Wulan Saputra,Jakarta,Face Wash Plus,107000,1.0,Credit Card
+T06162,20/06/2025,Yusuf Lubis,Surabaya,Shirt Basic,409000,,Bank Transfer
+T07302,28/08/2025,Indah Gunawan,Jakarta,Lipstick Premium,Rp 91.000,2.0,COD
+T07488,07/09/2025,Tono Susanto,Makassar,Chili Sauce Premium,Rp 55.000,1.0,E-Wallet
+T08575,29/10/2025,Agus Permata,Jkt,Coffee Plus,Rp 135.000,2.0,E-Wallet
+T01656,2024-07-27,Maya Lubis,denpasar,Chili Sauce Mini,18000,3.0,Bank Transfer
+T03232,12/12/2024,Ayu Purnama, Surabaya ,Serum Premium,177000,4.0,Bank Transfer
+T06651,2025-07-20,Maya Rahayu,SEMARANG,Coffee Plus,Rp 135.000,1.0,E-Wallet
+T07384,01/09/2025,Indah Firmansyah,Makassar,Smartwatch Plus,1102000,4.0,COD
+T03306,2024-12-15,Dian Halim,SURABAYA,Perfume Basic,Rp 98.000,2.0,Bank Transfer
+T06410,2025-07-06,Hadi Wibowo,Denpasar,Earphone Premium,1120000,3.0,E-Wallet
+T09363,05/12/2025,Hadi Nasution,jakarta,Keyboard Plus,Rp 884.000,3.0,E-Wallet
+T08448,2025-10-22,Putri Siregar,Semarang,Chips Premium,Rp 55.000,,E-Wallet
+T05380,2025-04-29,Adi Wijaya, Bandung ,Perfume Basic,98000,2.0,E-Wallet
+T05101,2025-04-09,Hadi Purnama,bandung,Sunscreen Mini,160000,1.0,E-Wallet
+T07969,2025-09-29,Adi Kurniawan,Makassar,Shelf Plus,573000,1.0,E-Wallet
+T06028,2025-06-12,Budi Wibowo, Makassar ,Lipstick Premium,91000,1.0,E-Wallet
+T05719,21/05/2025,Wulan Wijaya,YOGYAKARTA,Chips Premium,55000,1.0,COD
+T00674,2024-04-06,Rina Hidayat,Surabaya,Chili Sauce Premium,Rp 55.000,,E-Wallet
+T06754,2025-07-27,Yusuf Nugroho,Jakarta,Pants Plus,Rp 310.000,1.0,
+T03380,20/12/2024,Kartika Wijaya,Bandung,Chips Plus,64000,2.0,Credit Card
+T04218,2025-02-28,Budi Gunawan,Surabaya,Dates Mini,Rp 72.000,2.0,
+T08795,2025-11-09,Lestari Lubis,Jogja,Chili Sauce Premium,55000,1.0,E-Wallet
+T08707,2025-11-05,Tono Firmansyah,Surabaya,Honey Premium,98000,2.0,COD
+T07754,2025-09-19,Budi Permata, Makassar ,Shelf Plus,Rp 573.000,1.0,E-Wallet
+T06551,14/07/2025,Dian Gunawan,jakarta,Lipstick Premium,91000,1.0,COD
+T01609,22/07/2024,Sari Nugroho,bandung,Earphone Basic,Rp 709.000,2.0,COD
+T01079,25/05/2024,Wulan Anggraini, Denpasar ,Face Wash Mini,95000,2.0,E-Wallet
+T08684,04/11/2025,Dian Hidayat,SURABAYA,Bed Sheet Mini,Rp 74.000,3.0,Credit Card
+T00275,2024-02-25,Gita Gunawan,MEDAN,Bed Sheet Plus,492000,2.0,E-Wallet
+T08359,2025-10-17,Wulan Gunawan,Bandung,Smartwatch Plus,Rp 1.102.000,1.0,COD
+T01795,10/08/2024,Nanda Permata,surabaya,Shoes Premium,Rp 383.000,1.0,
+T03102,02/12/2024,Maya Hidayat,semarang,Chips Mini,Rp 122.000,2.0,E-Wallet
+T02359,2024-10-02,Gita Lubis,JAKARTA,Shoes Premium,383000,1.0,E-Wallet
+T03449,2024-12-27,Kartika Wijaya,Bandung,Jacket Basic,Rp 440.000,1.0,Bank Transfer
+T03206,2024-12-11,Yusuf Susanto,surabaya,Earphone Basic,Rp 709.000,2.0,E-Wallet
+T04943,2025-03-29,Indah Pratama,Bandung,Dates Plus,Rp 53.000,2.0,E-Wallet
+T08922,12/11/2025,Bayu Permata,Denpasar,Smartwatch Basic,789000,3.0,E-Wallet
+T05415,2025-05-02,Wulan Maharani,Semarang,Bed Sheet Plus,492000,2.0,COD
+T09486,2025-12-10,Joko Nasution,Medan,Jacket Premium,390000,2.0,
+T04424,08/03/2025,Sari Nugroho,Surabaya,Shoes Premium,383000,1.0,E-Wallet
+T00417,2024-03-15,Hadi Purnama, Bandung ,Honey Premium,98000,3.0,E-Wallet
+T00051,2024-01-12,Rina Rahayu,Yogyakarta,Power Bank Basic,Rp 1.070.000,1.0,E-Wallet
+T08744,2025-11-07,Kartika Purnama,,Lamp Plus,129000,1.0,COD
+T04140,2025-02-21,Fajar Setiawan,Jkt,Coffee Mini,Rp 44.000,,E-Wallet
+T03106,2024-12-02,Dewi Saputra,Jakarta,Earphone Premium,Rp 1.120.000,4.0,E-Wallet
+T01514,2024-07-14,Putri Permata,Medan,Blender Premium,251000,2.0,Bank Transfer
+T06350,2025-07-02,Rizky Lubis,SURABAYA,Serum Mini,225000,2.0,E-Wallet
+T01703,31/07/2024,Maya Anggraini,Bandung,Serum Basic,Rp 167.000,2.0,E-Wallet
+T06632,19/07/2025,Maya Hidayat,Bandung,Pants Plus,Rp 310.000,2.0,E-Wallet
+T08840,2025-11-11,Kartika Permata,Makassar,Speaker Premium,Rp 1.281.000,2.0,Bank Transfer
+T07418,2025-09-03,Dewi Purnama, Jakarta ,Jacket Premium,Rp 390.000,2.0,COD
+T02821,11/11/2024,Bayu Lubis,Makassar,Shelf Plus,573000,1.0,
+T05984,08/06/2025,Gita Anggraini,Medan,Shoes Mini,Rp 356.000,1.0,E-Wallet
+T02448,2024-10-09,Hadi Halim,Jakarta,Dress Plus,400000,3.0,Bank Transfer
+T08356,2025-10-17,Bayu Hidayat,Jakarta,Speaker Basic,833000,1.0,Bank Transfer
+T03858,2025-01-31,Kartika Wijaya,Bandung,Jacket Mini,Rp 362.000,1.0,E-Wallet
+T06831,2025-07-31,Gita Lubis,Jakarta,Speaker Mini,216000,4.0,E-Wallet
+T02216,21/09/2024,Rizky Lubis,Semarang,Coffee Mini,Rp 44.000,2.0,Bank Transfer
+T08242,11/10/2025,Gita Lubis,Jakarta,Earphone Basic,Rp 709.000,2.0,COD
+T01618,2024-07-23,Budi Halim, Surabaya ,Lamp Plus,Rp 129.000,1.0,E-Wallet
+T01278,2024-06-18,Yusuf Lubis,Surabaya,Dress Mini,Rp 188.000,1.0,Bank Transfer
+T06061,2025-06-14,Indah Pratama, Bandung ,Chips Plus,64000,2.0,Bank Transfer
+T03318,2024-12-16,Indah Gunawan, Jakarta ,Perfume Basic,98000,2.0,E-Wallet
+T05825,2025-05-29,Fitri Firmansyah, Denpasar ,Honey Premium,98000,3.0,COD
+T09276,2025-11-30,Bayu Firmansyah,Jakarta,Chips Plus,Rp 64.000,2.0,Bank Transfer
+T04798,2025-03-23,Rizky Gunawan,BANDUNG,Chili Sauce Premium,55000,3.0,Credit Card
+T08366,2025-10-18,Ayu Saputra,Bandung,Pants Mini,Rp 415.000,2.0,E-Wallet
+T08414,20/10/2025,Agus Purnama,BANDUNG,Perfume Mini,Rp 223.000,2.0,
+T09086,2025-11-21,Bayu Setiawan,Medan,Face Wash Plus,107000,2.0,E-Wallet
+T01651,2024-07-27,Yusuf Nugroho,Jakarta,Blender Premium,Rp 251.000,3.0,E-Wallet
+T00252,21/02/2024,Tono Firmansyah,Surabaya,Chili Sauce Premium,Rp 55.000,1.0,Bank Transfer
+T06517,2025-07-13,Eka Kurniawan,Bandung,Blender Basic,388000,1.0,COD
+T04322,2025-03-04,Putri Maharani,jakarta,Blender Basic,Rp 388.000,2.0,COD
+T04641,2025-03-16,Kartika Nasution,Bandung,Chips Plus,Rp 64.000,4.0,Credit Card
+T00622,2024-04-01,Lestari Hidayat, Denpasar ,Chips Plus,64000,2.0,COD
+T07515,2025-09-08,Bayu Nasution,Bandung,Chili Sauce Basic,Rp 27.000,3.0,Bank Transfer
+T04783,2025-03-22,Budi Nasution,Denpasar,Perfume Basic,Rp 98.000,1.0,COD
+T06518,2025-07-13,Gita Nugroho,Yogyakarta,Coffee Premium,47000,2.0,COD
+T01902,2024-08-21,Adi Permata,,Dress Plus,Rp 400.000,2.0,Bank Transfer
+T00048,2024-01-11,Fitri Firmansyah,Denpasar,Bed Sheet Mini,74000,1.0,Bank Transfer
+T02603,2024-10-22,Rizky Lubis,Surabaya,Jacket Basic,440000,1.0,Bank Transfer
+T05013,2025-04-03,Eka Susanto,Jkt,Coffee Basic,44000,2.0,E-Wallet
+T03161,2024-12-07,Indah Firmansyah, Makassar ,Face Wash Basic,Rp 41.000,2.0,E-Wallet
+T01348,2024-06-26,Gita Lubis,denpasar,Face Wash Basic,Rp 41.000,2.0,COD
+T07094,2025-08-17,Indah Susanto,,Face Wash Plus,107000,2.0,E-Wallet
+T00096,2024-01-21,Maya Anggraini,Jkt,Serum Mini,Rp 225.000,2.0,Credit Card
+T05404,01/05/2025,Budi Permata,Makassar,Smartwatch Mini,Rp 359.000,1.0,E-Wallet
+T09516,2025-12-11,Bayu Halim,Bandung,Chili Sauce Premium,55000,,Bank Transfer
+T07017,2025-08-12,Agus Gunawan,Denpasar,Jacket Basic,440000,1.0,COD
+T04774,2025-03-22,Bayu Nasution,,Chips Premium,55000,2.0,E-Wallet
+T01473,2024-07-10,Rizky Kurniawan,Surabaya,Shoes Premium,383000,1.0,E-Wallet
+T05742,2025-05-23,Putri Lubis,DENPASAR,Lipstick Premium,91000,1.0,Bank Transfer
+T07953,29/09/2025,Fitri Maharani,Bandung,Speaker Premium,Rp 1.281.000,1.0,Credit Card
+T01559,18/07/2024,Rina Rahayu,Jakarta,Earphone Premium,Rp 1.120.000,2.0,E-Wallet
+T08120,2025-10-06,Ayu Purnama,DENPASAR,Earphone Basic,Rp 709.000,1.0,Credit Card
+T05815,2025-05-29,Joko Lubis,Jakarta,Shirt Plus,408000,2.0,Bank Transfer
+T04339,2025-03-05,Agus Maharani,Makassar,Dress Basic,122000,1.0,Bank Transfer
+T08882,2025-11-11,Maya Setiawan,Bandung,Smartwatch Premium,458000,,Bank Transfer
+T04039,2025-02-13,Kartika Halim,YOGYAKARTA,Power Bank Mini,Rp 1.391.000,2.0,E-Wallet
+T07232,2025-08-24,Fajar Saputra,Denpasar,Chili Sauce Premium,55000,2.0,Bank Transfer
+T06214,23/06/2025,Hadi Siregar,jakarta,Smartwatch Basic,Rp 789.000,2.0,E-Wallet
+T02046,05/09/2024,Indah Anggraini,Bandung,Dates Premium,Rp 115.000,1.0,COD
+T00097,2024-01-21,Indah Anggraini,Jakarta,Speaker Mini,216000,1.0,E-Wallet
+T03888,02/02/2025,Wulan Wijaya, Bandung ,Dates Basic,Rp 58.000,1.0,E-Wallet
+T09874,2025-12-25,Maya Nugroho,Yogyakarta,Blender Plus,Rp 381.000,1.0,
+T02252,2024-09-23,Adi Permata,semarang,Chips Plus,Rp 64.000,2.0,E-Wallet
+T07943,2025-09-28,Joko Nugroho,Jakarta,Earphone Mini,Rp 820.000,2.0,Bank Transfer
+T02456,2024-10-09,Gita Nugroho,Bandung,Shirt Mini,Rp 258.000,1.0,Credit Card
+T03152,2024-12-07,Hadi Wijaya, Jakarta ,Earphone Basic,Rp 709.000,2.0,COD
+T06755,2025-07-27,Gita Pratama,Jkt,Keyboard Plus,884000,1.0,COD
+T02877,2024-11-14,Adi Firmansyah,Bandung,Serum Premium,Rp 177.000,2.0,E-Wallet
+T06443,08/07/2025,Dian Halim,semarang,Perfume Mini,223000,1.0,Bank Transfer
+T01057,2024-05-22,Tono Nasution,Jakarta,Chips Plus,64000,2.0,COD
+T07389,02/09/2025,Tono Pratama,Makassar,Speaker Plus,297000,2.0,E-Wallet
+T09203,27/11/2025,Fitri Maharani, Bandung ,Honey Premium,Rp 98.000,2.0,E-Wallet
+T00591,2024-03-30,Putri Lubis,Denpasar,Jacket Premium,Rp 390.000,2.0,Bank Transfer
+T02749,2024-11-05,Agus Nasution,JAKARTA,Shoes Premium,Rp 383.000,1.0,E-Wallet
+T03938,2025-02-05,Rizky Hidayat,Surabaya,Blender Basic,Rp 388.000,2.0,COD
+T00953,2024-05-08,Budi Kurniawan,Jakarta,Shirt Mini,Rp 258.000,1.0,
+T08619,31/10/2025,Lestari Anggraini,,Shoes Premium,383000,-1.0,E-Wallet
+T08986,2025-11-15,Eka Kurniawan,Jakarta,Honey Premium,98000,2.0,E-Wallet
+T09278,2025-12-01,Putri Anggraini,Medan,Power Bank Mini,Rp 1.391.000,1.0,E-Wallet
+T07263,2025-08-26,Gita Gunawan,Surabaya,Power Bank Basic,Rp 1.070.000,1.0,Bank Transfer
+T09234,28/11/2025,Rizky Gunawan,Medan,Lipstick Mini,Rp 209.000,2.0,Bank Transfer
