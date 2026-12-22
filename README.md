@@ -9,7 +9,9 @@ This repository is part of a self-study path towards data analytics, data scienc
 1. [numpy-full-tutorial](https://github.com/jutionck/numpy-full-tutorial): modules 00–07 (Python basics and arrays)
 2. **pandas-full-tutorial** (this repository): modules 02–12 and the final project (data cleaning and analysis)
 3. [sql-with-python-tutorial](https://github.com/jutionck/sql-with-python-tutorial): modules 00–07 and the final project (databases and pipelines)
-4. [numpy-full-tutorial](https://github.com/jutionck/numpy-full-tutorial): modules 08–12 and the mini projects (preparation for machine learning)
+4. [statistics-full-tutorial](https://github.com/jutionck/statistics-full-tutorial): modules 00–08 and the final project (uncertainty, tests, and regression)
+5. [numpy-full-tutorial](https://github.com/jutionck/numpy-full-tutorial): modules 08–12 and the mini projects (preparation for machine learning)
+6. [machine-learning-full-tutorial](https://github.com/jutionck/machine-learning-full-tutorial): modules 00–09 and the final project (scikit-learn)
 
 Modules 00–01 cover the same Python basics as `numpy-full-tutorial`, so skip them if you have done those.
 
@@ -65,4 +67,4 @@ Files you save during the exercises go to `output/`.
 
 ## Next steps
 
-After the final project you will have `output/customer_features.parquet`, a table ready for your first model. Continue with [sql-with-python-tutorial](https://github.com/jutionck/sql-with-python-tutorial), which uses the same data. Suggested order after the learning path: basic statistics → scikit-learn (train/test split, logistic regression, evaluation) → feature engineering.
+After the final project you will have `output/customer_features.parquet`, a table ready for your first model. Continue with [sql-with-python-tutorial](https://github.com/jutionck/sql-with-python-tutorial), which uses the same data. The features come back in [machine-learning-full-tutorial](https://github.com/jutionck/machine-learning-full-tutorial), the last part of the learning path.
