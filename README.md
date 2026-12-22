@@ -2,6 +2,17 @@
 
 Personal study material: from Python basics to an analytics project with pandas 3, as a foundation for data analytics, data science, and machine learning.
 
+## Learning path
+
+This repository is part of a self-study path towards data analytics, data science, and machine learning:
+
+1. [numpy-full-tutorial](https://github.com/jutionck/numpy-full-tutorial): modules 00–07 (Python basics and arrays)
+2. **pandas-full-tutorial** (this repository): modules 02–12 and the final project (data cleaning and analysis)
+3. [sql-with-python-tutorial](https://github.com/jutionck/sql-with-python-tutorial): modules 00–07 and the final project (databases and pipelines)
+4. [numpy-full-tutorial](https://github.com/jutionck/numpy-full-tutorial): modules 08–12 and the mini projects (preparation for machine learning)
+
+Modules 00–01 cover the same Python basics as `numpy-full-tutorial`, so skip them if you have done those.
+
 ## Getting started
 
 ```bash
